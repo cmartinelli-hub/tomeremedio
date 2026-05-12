@@ -1,0 +1,7192 @@
+[
+  {
+    "nome": "Cetoprofeno",
+    "dosagemSugerida": "50mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Profenid",
+      "Cetoprofeno"
+    ]
+  },
+  {
+    "nome": "Cetoprofeno",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Profenid Retard"
+    ]
+  },
+  {
+    "nome": "Colchicina",
+    "dosagemSugerida": "0.5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Colchis"
+    ]
+  },
+  {
+    "nome": "Colchicina",
+    "dosagemSugerida": "1mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Colchis"
+    ]
+  },
+  {
+    "nome": "Diclofenaco Potássico",
+    "dosagemSugerida": "50mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Cataflam"
+    ]
+  },
+  {
+    "nome": "Diclofenaco Sódico",
+    "dosagemSugerida": "50mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Voltaren",
+      "Cataflam",
+      "Diclofenaco"
+    ]
+  },
+  {
+    "nome": "Dipirona",
+    "dosagemSugerida": "500mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Novalgina",
+      "Dipirona",
+      "Magnopyrol"
+    ]
+  },
+  {
+    "nome": "Dipirona",
+    "dosagemSugerida": "1g",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Novalgina"
+    ]
+  },
+  {
+    "nome": "Ibuprofeno",
+    "dosagemSugerida": "200mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Advil",
+      "Alivium",
+      "Ibuprofeno"
+    ]
+  },
+  {
+    "nome": "Ibuprofeno",
+    "dosagemSugerida": "400mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Advil",
+      "Alivium"
+    ]
+  },
+  {
+    "nome": "Ibuprofeno",
+    "dosagemSugerida": "600mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Advil"
+    ]
+  },
+  {
+    "nome": "Lidocaína pomada",
+    "dosagemSugerida": "5%",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Xylocaína",
+      "Lidocaína"
+    ]
+  },
+  {
+    "nome": "Lidocaína spray",
+    "dosagemSugerida": "10%",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Xylocaína spray"
+    ]
+  },
+  {
+    "nome": "Meloxicam",
+    "dosagemSugerida": "7.5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Melox",
+      "Meloxicam"
+    ]
+  },
+  {
+    "nome": "Meloxicam",
+    "dosagemSugerida": "15mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Melox"
+    ]
+  },
+  {
+    "nome": "Naproxeno",
+    "dosagemSugerida": "250mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Flanax",
+      "Naproxeno"
+    ]
+  },
+  {
+    "nome": "Naproxeno",
+    "dosagemSugerida": "500mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Flanax"
+    ]
+  },
+  {
+    "nome": "Nimesulida",
+    "dosagemSugerida": "100mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Nisulid",
+      "Scutam",
+      "Nimesulida"
+    ]
+  },
+  {
+    "nome": "Paracetamol",
+    "dosagemSugerida": "500mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Tylenol",
+      "Paracetamol"
+    ]
+  },
+  {
+    "nome": "Paracetamol",
+    "dosagemSugerida": "750mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Tylenol"
+    ]
+  },
+  {
+    "nome": "Paracetamol",
+    "dosagemSugerida": "1g",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Tylenol"
+    ]
+  },
+  {
+    "nome": "Piroxicam",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Analgésico",
+    "comerciais": [
+      "Feldene",
+      "Piroxicam"
+    ]
+  },
+  {
+    "nome": "Buprenorfina adesivo",
+    "dosagemSugerida": "5mcg/h",
+    "frequencia": "1 adesivo por semana",
+    "intervaloHoras": 168,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Norspan",
+      "Bupronal"
+    ]
+  },
+  {
+    "nome": "Codeína",
+    "dosagemSugerida": "30mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Codein",
+      "Belacodid"
+    ]
+  },
+  {
+    "nome": "Codeína + Paracetamol",
+    "dosagemSugerida": "30mg + 500mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Tylex",
+      "Pacol"
+    ]
+  },
+  {
+    "nome": "Codeína + Paracetamol",
+    "dosagemSugerida": "60mg + 500mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Tylex 60"
+    ]
+  },
+  {
+    "nome": "Fentanil adesivo",
+    "dosagemSugerida": "12mcg/h",
+    "frequencia": "1 adesivo a cada 72h",
+    "intervaloHoras": 72,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Duragesic",
+      "Matrifen"
+    ]
+  },
+  {
+    "nome": "Fentanil adesivo",
+    "dosagemSugerida": "25mcg/h",
+    "frequencia": "1 adesivo a cada 72h",
+    "intervaloHoras": 72,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Duragesic",
+      "Matrifen"
+    ]
+  },
+  {
+    "nome": "Fentanil adesivo",
+    "dosagemSugerida": "50mcg/h",
+    "frequencia": "1 adesivo a cada 72h",
+    "intervaloHoras": 72,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Duragesic"
+    ]
+  },
+  {
+    "nome": "Metadona",
+    "dosagemSugerida": "10mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Metedon"
+    ]
+  },
+  {
+    "nome": "Morfina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Dimorf",
+      "Morfina"
+    ]
+  },
+  {
+    "nome": "Morfina",
+    "dosagemSugerida": "30mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Dimorf LC"
+    ]
+  },
+  {
+    "nome": "Oxicodona",
+    "dosagemSugerida": "10mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "OxyContin",
+      "Oxicodona"
+    ]
+  },
+  {
+    "nome": "Oxicodona",
+    "dosagemSugerida": "20mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "OxyContin"
+    ]
+  },
+  {
+    "nome": "Oxicodona + Naloxona",
+    "dosagemSugerida": "10mg + 5mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "OxyNal"
+    ]
+  },
+  {
+    "nome": "Tramadol",
+    "dosagemSugerida": "50mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Tramal",
+      "Tramadol",
+      "Tramalon"
+    ]
+  },
+  {
+    "nome": "Tramadol",
+    "dosagemSugerida": "100mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Analgésico Opioide",
+    "comerciais": [
+      "Tramal",
+      "Tramadol"
+    ]
+  },
+  {
+    "nome": "Alprazolam",
+    "dosagemSugerida": "0.5mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Frontal",
+      "Alprazolam",
+      "Apz"
+    ]
+  },
+  {
+    "nome": "Alprazolam",
+    "dosagemSugerida": "1mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Frontal",
+      "Apz"
+    ]
+  },
+  {
+    "nome": "Alprazolam",
+    "dosagemSugerida": "2mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Frontal XR"
+    ]
+  },
+  {
+    "nome": "Bromazepam",
+    "dosagemSugerida": "3mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Lexotan",
+      "Bromazepam",
+      "Somalium"
+    ]
+  },
+  {
+    "nome": "Bromazepam",
+    "dosagemSugerida": "6mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Lexotan"
+    ]
+  },
+  {
+    "nome": "Buspirona",
+    "dosagemSugerida": "5mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Buspar"
+    ]
+  },
+  {
+    "nome": "Buspirona",
+    "dosagemSugerida": "10mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Buspar"
+    ]
+  },
+  {
+    "nome": "Clonazepam",
+    "dosagemSugerida": "2mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Rivotril",
+      "Clonazepam",
+      "Clonotril"
+    ]
+  },
+  {
+    "nome": "Clonazepam",
+    "dosagemSugerida": "0.5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Rivotril",
+      "Clonazepam"
+    ]
+  },
+  {
+    "nome": "Diazepam",
+    "dosagemSugerida": "5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Valium",
+      "Diazepam",
+      "Ansilive"
+    ]
+  },
+  {
+    "nome": "Diazepam",
+    "dosagemSugerida": "10mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Valium"
+    ]
+  },
+  {
+    "nome": "Lorazepam",
+    "dosagemSugerida": "1mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Lorax",
+      "Mesmerin"
+    ]
+  },
+  {
+    "nome": "Lorazepam",
+    "dosagemSugerida": "2mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Lorax"
+    ]
+  },
+  {
+    "nome": "Midazolam",
+    "dosagemSugerida": "7.5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Dormonid"
+    ]
+  },
+  {
+    "nome": "Midazolam",
+    "dosagemSugerida": "15mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Ansiolítico",
+    "comerciais": [
+      "Dormonid"
+    ]
+  },
+  {
+    "nome": "Anlodipino",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Norvasc",
+      "Pressat",
+      "Anlador"
+    ]
+  },
+  {
+    "nome": "Anlodipino",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Norvasc",
+      "Pressat",
+      "Anlador"
+    ]
+  },
+  {
+    "nome": "Candesartana",
+    "dosagemSugerida": "8mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Atacand",
+      "Candestad"
+    ]
+  },
+  {
+    "nome": "Candesartana",
+    "dosagemSugerida": "16mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Atacand"
+    ]
+  },
+  {
+    "nome": "Captopril",
+    "dosagemSugerida": "25mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Capoten"
+    ]
+  },
+  {
+    "nome": "Captopril",
+    "dosagemSugerida": "50mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Capoten"
+    ]
+  },
+  {
+    "nome": "Clonidina",
+    "dosagemSugerida": "0.1mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Atensina",
+      "Clonidin"
+    ]
+  },
+  {
+    "nome": "Clonidina",
+    "dosagemSugerida": "0.2mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Atensina"
+    ]
+  },
+  {
+    "nome": "Enalapril",
+    "dosagemSugerida": "10mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Renitec",
+      "Enalapril"
+    ]
+  },
+  {
+    "nome": "Enalapril",
+    "dosagemSugerida": "20mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Renitec",
+      "Enalapril"
+    ]
+  },
+  {
+    "nome": "Enalapril",
+    "dosagemSugerida": "5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Renitec"
+    ]
+  },
+  {
+    "nome": "Hidroclorotiazida",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Clorana"
+    ]
+  },
+  {
+    "nome": "Hidroclorotiazida",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Clorana"
+    ]
+  },
+  {
+    "nome": "Lisinopril",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Zestril",
+      "Prinivil"
+    ]
+  },
+  {
+    "nome": "Lisinopril",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Zestril",
+      "Prinivil"
+    ]
+  },
+  {
+    "nome": "Losartana Potássica",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Corus",
+      "Losart",
+      "Aradois"
+    ]
+  },
+  {
+    "nome": "Losartana Potássica",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Corus",
+      "Losart"
+    ]
+  },
+  {
+    "nome": "Losartana Potássica",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Corus",
+      "Losart"
+    ]
+  },
+  {
+    "nome": "Metildopa",
+    "dosagemSugerida": "250mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Aldomet"
+    ]
+  },
+  {
+    "nome": "Metildopa",
+    "dosagemSugerida": "500mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Aldomet"
+    ]
+  },
+  {
+    "nome": "Minoxidil",
+    "dosagemSugerida": "5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Loniten"
+    ]
+  },
+  {
+    "nome": "Minoxidil",
+    "dosagemSugerida": "10mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Loniten"
+    ]
+  },
+  {
+    "nome": "Nifedipino",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Adalat",
+      "Nifedil"
+    ]
+  },
+  {
+    "nome": "Nifedipino",
+    "dosagemSugerida": "30mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Adalat OROS"
+    ]
+  },
+  {
+    "nome": "Olmesartana",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Benicar",
+      "Olmetec"
+    ]
+  },
+  {
+    "nome": "Olmesartana",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Benicar"
+    ]
+  },
+  {
+    "nome": "Prazosina",
+    "dosagemSugerida": "1mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Minipress"
+    ]
+  },
+  {
+    "nome": "Prazosina",
+    "dosagemSugerida": "2mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Minipress"
+    ]
+  },
+  {
+    "nome": "Ramipril",
+    "dosagemSugerida": "5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Triatec"
+    ]
+  },
+  {
+    "nome": "Ramipril",
+    "dosagemSugerida": "10mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Triatec"
+    ]
+  },
+  {
+    "nome": "Telmisartana",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Micardis",
+      "Telmilast"
+    ]
+  },
+  {
+    "nome": "Telmisartana",
+    "dosagemSugerida": "80mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Micardis",
+      "Telmilast"
+    ]
+  },
+  {
+    "nome": "Valsartana",
+    "dosagemSugerida": "80mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Diovan",
+      "Valsart"
+    ]
+  },
+  {
+    "nome": "Valsartana",
+    "dosagemSugerida": "160mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Diovan",
+      "Valsart"
+    ]
+  },
+  {
+    "nome": "Valsartana",
+    "dosagemSugerida": "320mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-hipertensivo",
+    "comerciais": [
+      "Diovan"
+    ]
+  },
+  {
+    "nome": "Celecoxibe",
+    "dosagemSugerida": "200mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Celebra"
+    ]
+  },
+  {
+    "nome": "Celecoxibe",
+    "dosagemSugerida": "400mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Celebra"
+    ]
+  },
+  {
+    "nome": "Diclofenaco Potássico",
+    "dosagemSugerida": "50mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Cataflam"
+    ]
+  },
+  {
+    "nome": "Diclofenaco Sódico",
+    "dosagemSugerida": "50mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Voltaren"
+    ]
+  },
+  {
+    "nome": "Etoricoxibe",
+    "dosagemSugerida": "60mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Arcoxia"
+    ]
+  },
+  {
+    "nome": "Etoricoxibe",
+    "dosagemSugerida": "90mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Arcoxia"
+    ]
+  },
+  {
+    "nome": "Etoricoxibe",
+    "dosagemSugerida": "120mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Arcoxia"
+    ]
+  },
+  {
+    "nome": "Hidroxicloroquina",
+    "dosagemSugerida": "400mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Reuquinol",
+      "Plaquenil"
+    ]
+  },
+  {
+    "nome": "Ibuprofeno",
+    "dosagemSugerida": "600mg",
+    "frequencia": "6 em 6 horas",
+    "intervaloHoras": 6,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Advil",
+      "Alivium"
+    ]
+  },
+  {
+    "nome": "Leflunomida",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Arava",
+      "Leflunomida"
+    ]
+  },
+  {
+    "nome": "Meloxicam",
+    "dosagemSugerida": "7.5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Melox"
+    ]
+  },
+  {
+    "nome": "Meloxicam",
+    "dosagemSugerida": "15mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Melox"
+    ]
+  },
+  {
+    "nome": "Nimesulida",
+    "dosagemSugerida": "100mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Nisulid",
+      "Scutam"
+    ]
+  },
+  {
+    "nome": "Piroxicam",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Feldene"
+    ]
+  },
+  {
+    "nome": "Prednisona",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Meticorten"
+    ]
+  },
+  {
+    "nome": "Sulfassalazina",
+    "dosagemSugerida": "500mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Anti-inflamatório",
+    "comerciais": [
+      "Azulfin"
+    ]
+  },
+  {
+    "nome": "Adrenalina (Epinefrina) autoinjetor",
+    "dosagemSugerida": "0.3mg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Antialérgico",
+    "comerciais": [
+      "Epipen"
+    ]
+  },
+  {
+    "nome": "Cetirizina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antialérgico",
+    "comerciais": [
+      "Zyrtec",
+      "Cetirizina",
+      "Reactine"
+    ]
+  },
+  {
+    "nome": "Desloratadina",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antialérgico",
+    "comerciais": [
+      "Desalex",
+      "Loratamed"
+    ]
+  },
+  {
+    "nome": "Dexametasona",
+    "dosagemSugerida": "4mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antialérgico",
+    "comerciais": [
+      "Decadron"
+    ]
+  },
+  {
+    "nome": "Dexclorfeniramina",
+    "dosagemSugerida": "2mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Antialérgico",
+    "comerciais": [
+      "Polaramine"
+    ]
+  },
+  {
+    "nome": "Hidroxizina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antialérgico",
+    "comerciais": [
+      "Hixizine",
+      "Paxidrin"
+    ]
+  },
+  {
+    "nome": "Levocetirizina",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antialérgico",
+    "comerciais": [
+      "Zyxem",
+      "Levocetirizina"
+    ]
+  },
+  {
+    "nome": "Loratadina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antialérgico",
+    "comerciais": [
+      "Claritin",
+      "Loratadina",
+      "Alergaliv"
+    ]
+  },
+  {
+    "nome": "Prednisolona",
+    "dosagemSugerida": "3mg/ml",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antialérgico",
+    "comerciais": [
+      "Predsim"
+    ]
+  },
+  {
+    "nome": "Prometazina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antialérgico",
+    "comerciais": [
+      "Fenergan"
+    ]
+  },
+  {
+    "nome": "Amoxicilina",
+    "dosagemSugerida": "500mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Amoxil",
+      "Amoxicilina",
+      "Novocilin"
+    ]
+  },
+  {
+    "nome": "Amoxicilina",
+    "dosagemSugerida": "1g",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Amoxil BD"
+    ]
+  },
+  {
+    "nome": "Amoxicilina + Clavulanato",
+    "dosagemSugerida": "875mg + 125mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Clavulin"
+    ]
+  },
+  {
+    "nome": "Amoxicilina + Clavulanato",
+    "dosagemSugerida": "500mg + 125mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Clavulin"
+    ]
+  },
+  {
+    "nome": "Azitromicina",
+    "dosagemSugerida": "500mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Zitromax",
+      "Azitromicina",
+      "Azi"
+    ]
+  },
+  {
+    "nome": "Benzilpenicilina Benzatina",
+    "dosagemSugerida": "1200000UI injetável",
+    "frequencia": "dose única",
+    "intervaloHoras": 0,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Benzetacil"
+    ]
+  },
+  {
+    "nome": "Benzilpenicilina Benzatina",
+    "dosagemSugerida": "600000UI injetável",
+    "frequencia": "dose única",
+    "intervaloHoras": 0,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Benzetacil"
+    ]
+  },
+  {
+    "nome": "Cefalexina",
+    "dosagemSugerida": "500mg",
+    "frequencia": "6 em 6 horas",
+    "intervaloHoras": 6,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Keflex",
+      "Cefalexina"
+    ]
+  },
+  {
+    "nome": "Cefalexina",
+    "dosagemSugerida": "1g",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Keflex"
+    ]
+  },
+  {
+    "nome": "Ciprofloxacino",
+    "dosagemSugerida": "500mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Cipro",
+      "Ciprofloxacino",
+      "Proflox"
+    ]
+  },
+  {
+    "nome": "Ciprofloxacino",
+    "dosagemSugerida": "750mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Cipro"
+    ]
+  },
+  {
+    "nome": "Clindamicina",
+    "dosagemSugerida": "300mg",
+    "frequencia": "6 em 6 horas",
+    "intervaloHoras": 6,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Dalacin C",
+      "Clindamicina"
+    ]
+  },
+  {
+    "nome": "Clindamicina",
+    "dosagemSugerida": "600mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Dalacin C"
+    ]
+  },
+  {
+    "nome": "Doxiciclina",
+    "dosagemSugerida": "100mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Vibramicina",
+      "Doxiciclina"
+    ]
+  },
+  {
+    "nome": "Fosfomicina",
+    "dosagemSugerida": "3g sachê",
+    "frequencia": "dose única",
+    "intervaloHoras": 0,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Monuril",
+      "Fosfomicina"
+    ]
+  },
+  {
+    "nome": "Levofloxacino",
+    "dosagemSugerida": "500mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Tavanic",
+      "Levofloxacino"
+    ]
+  },
+  {
+    "nome": "Levofloxacino",
+    "dosagemSugerida": "750mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Tavanic"
+    ]
+  },
+  {
+    "nome": "Metronidazol",
+    "dosagemSugerida": "250mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Flagyl",
+      "Metronidazol"
+    ]
+  },
+  {
+    "nome": "Metronidazol",
+    "dosagemSugerida": "400mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Flagyl"
+    ]
+  },
+  {
+    "nome": "Nitrofurantoína",
+    "dosagemSugerida": "100mg",
+    "frequencia": "6 em 6 horas",
+    "intervaloHoras": 6,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Macrodantina",
+      "Nitrofurantoína"
+    ]
+  },
+  {
+    "nome": "Norfloxacino",
+    "dosagemSugerida": "400mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Floxacin",
+      "Norfloxacino"
+    ]
+  },
+  {
+    "nome": "Penicilina V (Fenoximetilpenicilina)",
+    "dosagemSugerida": "500mg",
+    "frequencia": "6 em 6 horas",
+    "intervaloHoras": 6,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Pen-Ve-Oral"
+    ]
+  },
+  {
+    "nome": "Sulfametoxazol + Trimetoprima",
+    "dosagemSugerida": "400mg + 80mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Bactrim",
+      "Septra"
+    ]
+  },
+  {
+    "nome": "Sulfametoxazol + Trimetoprima (forte)",
+    "dosagemSugerida": "800mg + 160mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antibiótico",
+    "comerciais": [
+      "Bactrim F",
+      "Septra"
+    ]
+  },
+  {
+    "nome": "Apixabana",
+    "dosagemSugerida": "2.5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Eliquis"
+    ]
+  },
+  {
+    "nome": "Apixabana",
+    "dosagemSugerida": "5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Eliquis"
+    ]
+  },
+  {
+    "nome": "Dabigatrana",
+    "dosagemSugerida": "110mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Pradaxa"
+    ]
+  },
+  {
+    "nome": "Dabigatrana",
+    "dosagemSugerida": "150mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Pradaxa"
+    ]
+  },
+  {
+    "nome": "Enoxaparina",
+    "dosagemSugerida": "40mg injetável",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Clexane",
+      "Enoxaparina"
+    ]
+  },
+  {
+    "nome": "Enoxaparina",
+    "dosagemSugerida": "60mg injetável",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Clexane"
+    ]
+  },
+  {
+    "nome": "Fondaparinux",
+    "dosagemSugerida": "2.5mg injetável",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Arixtra"
+    ]
+  },
+  {
+    "nome": "Heparina",
+    "dosagemSugerida": "5000UI injetável",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Liquemine",
+      "Heparina"
+    ]
+  },
+  {
+    "nome": "Rivaroxabana",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Xarelto"
+    ]
+  },
+  {
+    "nome": "Rivaroxabana",
+    "dosagemSugerida": "15mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Xarelto"
+    ]
+  },
+  {
+    "nome": "Rivaroxabana",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Xarelto"
+    ]
+  },
+  {
+    "nome": "Varfarina",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Marevan",
+      "Varfarina"
+    ]
+  },
+  {
+    "nome": "Varfarina",
+    "dosagemSugerida": "2.5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoagulante",
+    "comerciais": [
+      "Marevan"
+    ]
+  },
+  {
+    "nome": "Desogestrel",
+    "dosagemSugerida": "0.075mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoncepcional",
+    "comerciais": [
+      "Cerazeta",
+      "Nortrel"
+    ]
+  },
+  {
+    "nome": "Estradiol (Terapia Hormonal)",
+    "dosagemSugerida": "1mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoncepcional",
+    "comerciais": [
+      "Estrofem",
+      "Primogyna"
+    ]
+  },
+  {
+    "nome": "Estradiol gel",
+    "dosagemSugerida": "0.6mg/g",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoncepcional",
+    "comerciais": [
+      "Oestrogel"
+    ]
+  },
+  {
+    "nome": "Etinilestradiol + Gestodeno",
+    "dosagemSugerida": "0.02mg + 0.075mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoncepcional",
+    "comerciais": [
+      "Tamisa",
+      "Harmonet"
+    ]
+  },
+  {
+    "nome": "Etinilestradiol + Levonorgestrel",
+    "dosagemSugerida": "0.03mg + 0.15mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoncepcional",
+    "comerciais": [
+      "Microvlar",
+      "Diane 35"
+    ]
+  },
+  {
+    "nome": "Medroxiprogesterona injetável",
+    "dosagemSugerida": "150mg",
+    "frequencia": "1 vez a cada 3 meses",
+    "intervaloHoras": 2160,
+    "categoria": "Anticoncepcional",
+    "comerciais": [
+      "Depo-Provera",
+      "Contracep"
+    ]
+  },
+  {
+    "nome": "Noretisterona",
+    "dosagemSugerida": "0.35mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoncepcional",
+    "comerciais": [
+      "Micronor",
+      "Noretisterona"
+    ]
+  },
+  {
+    "nome": "Progesterona micronizada",
+    "dosagemSugerida": "200mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticoncepcional",
+    "comerciais": [
+      "Utrogestan"
+    ]
+  },
+  {
+    "nome": "Progesterona micronizada",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticoncepcional",
+    "comerciais": [
+      "Utrogestan"
+    ]
+  },
+  {
+    "nome": "Carbamazepina",
+    "dosagemSugerida": "200mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Tegretol",
+      "Carbamazepina"
+    ]
+  },
+  {
+    "nome": "Carbamazepina",
+    "dosagemSugerida": "400mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Tegretol CR"
+    ]
+  },
+  {
+    "nome": "Clobazam",
+    "dosagemSugerida": "10mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Frisium",
+      "Clobazam"
+    ]
+  },
+  {
+    "nome": "Clobazam",
+    "dosagemSugerida": "20mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Frisium"
+    ]
+  },
+  {
+    "nome": "Etossuximida",
+    "dosagemSugerida": "250mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Zarontin"
+    ]
+  },
+  {
+    "nome": "Fenitoína",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Hidantal",
+      "Fenitoína"
+    ]
+  },
+  {
+    "nome": "Fenobarbital",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Gardenal",
+      "Fenobarbital"
+    ]
+  },
+  {
+    "nome": "Gabapentina",
+    "dosagemSugerida": "300mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Neurontin",
+      "Gabapentina"
+    ]
+  },
+  {
+    "nome": "Gabapentina",
+    "dosagemSugerida": "400mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Neurontin"
+    ]
+  },
+  {
+    "nome": "Lamotrigina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Lamictal",
+      "Lamotrigina"
+    ]
+  },
+  {
+    "nome": "Lamotrigina",
+    "dosagemSugerida": "50mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Lamictal",
+      "Lamotrigina"
+    ]
+  },
+  {
+    "nome": "Lamotrigina",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Lamictal"
+    ]
+  },
+  {
+    "nome": "Levetiracetam",
+    "dosagemSugerida": "250mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Keppra",
+      "Levetiracetam",
+      "Etira"
+    ]
+  },
+  {
+    "nome": "Levetiracetam",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Keppra",
+      "Levetiracetam"
+    ]
+  },
+  {
+    "nome": "Levetiracetam",
+    "dosagemSugerida": "750mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Keppra"
+    ]
+  },
+  {
+    "nome": "Oxcarbazepina",
+    "dosagemSugerida": "300mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Trileptal",
+      "Oxcarbazepina"
+    ]
+  },
+  {
+    "nome": "Oxcarbazepina",
+    "dosagemSugerida": "600mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Trileptal"
+    ]
+  },
+  {
+    "nome": "Perampanel",
+    "dosagemSugerida": "2mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Fycompa"
+    ]
+  },
+  {
+    "nome": "Perampanel",
+    "dosagemSugerida": "4mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Fycompa"
+    ]
+  },
+  {
+    "nome": "Pregabalina",
+    "dosagemSugerida": "75mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Lyrica",
+      "Pregabalina"
+    ]
+  },
+  {
+    "nome": "Pregabalina",
+    "dosagemSugerida": "150mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Lyrica",
+      "Pregabalina"
+    ]
+  },
+  {
+    "nome": "Topiramato",
+    "dosagemSugerida": "25mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Amato",
+      "Topiramato",
+      "Topaz"
+    ]
+  },
+  {
+    "nome": "Topiramato",
+    "dosagemSugerida": "50mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Amato",
+      "Topiramato"
+    ]
+  },
+  {
+    "nome": "Topiramato",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Amato",
+      "Topaz"
+    ]
+  },
+  {
+    "nome": "Valproato de Sódio",
+    "dosagemSugerida": "250mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Depakote"
+    ]
+  },
+  {
+    "nome": "Valproato de Sódio",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Depakote"
+    ]
+  },
+  {
+    "nome": "Vigabatrina",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Sabril"
+    ]
+  },
+  {
+    "nome": "Ácido Valpróico",
+    "dosagemSugerida": "250mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Depakene",
+      "Valpak"
+    ]
+  },
+  {
+    "nome": "Ácido Valpróico",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Anticonvulsivante",
+    "comerciais": [
+      "Depakene",
+      "Valpak"
+    ]
+  },
+  {
+    "nome": "Donepezila",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Eranz",
+      "Donepezila",
+      "Alzeim"
+    ]
+  },
+  {
+    "nome": "Donepezila",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Eranz",
+      "Alzeim"
+    ]
+  },
+  {
+    "nome": "Galantamina",
+    "dosagemSugerida": "4mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Reminyl",
+      "Galantamina"
+    ]
+  },
+  {
+    "nome": "Galantamina",
+    "dosagemSugerida": "8mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Reminyl"
+    ]
+  },
+  {
+    "nome": "Memantina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Ebix",
+      "Alentina",
+      "Memantina"
+    ]
+  },
+  {
+    "nome": "Memantina",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Ebix"
+    ]
+  },
+  {
+    "nome": "Rivastigmina",
+    "dosagemSugerida": "1.5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Exelon",
+      "Rivastigmina"
+    ]
+  },
+  {
+    "nome": "Rivastigmina",
+    "dosagemSugerida": "3mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Exelon"
+    ]
+  },
+  {
+    "nome": "Rivastigmina",
+    "dosagemSugerida": "4.5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Exelon"
+    ]
+  },
+  {
+    "nome": "Rivastigmina",
+    "dosagemSugerida": "6mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Exelon"
+    ]
+  },
+  {
+    "nome": "Rivastigmina adesivo",
+    "dosagemSugerida": "4.6mg/24h",
+    "frequencia": "1 adesivo ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Exelon Patch"
+    ]
+  },
+  {
+    "nome": "Rivastigmina adesivo",
+    "dosagemSugerida": "9.5mg/24h",
+    "frequencia": "1 adesivo ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidemencial",
+    "comerciais": [
+      "Exelon Patch"
+    ]
+  },
+  {
+    "nome": "Agomelatina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Valdoxan"
+    ]
+  },
+  {
+    "nome": "Amitriptilina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Tryptanol",
+      "Amytril",
+      "Amitriptilina"
+    ]
+  },
+  {
+    "nome": "Amitriptilina",
+    "dosagemSugerida": "75mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Tryptanol"
+    ]
+  },
+  {
+    "nome": "Bupropiona",
+    "dosagemSugerida": "150mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Zyban",
+      "Bup"
+    ]
+  },
+  {
+    "nome": "Bupropiona",
+    "dosagemSugerida": "300mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Zyban"
+    ]
+  },
+  {
+    "nome": "Citalopram",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Citalopram",
+      "Denyl"
+    ]
+  },
+  {
+    "nome": "Citalopram",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Citalopram"
+    ]
+  },
+  {
+    "nome": "Clomipramina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Anafranil"
+    ]
+  },
+  {
+    "nome": "Clomipramina",
+    "dosagemSugerida": "75mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Anafranil"
+    ]
+  },
+  {
+    "nome": "Desvenlafaxina",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Pristiq",
+      "Desvefax"
+    ]
+  },
+  {
+    "nome": "Desvenlafaxina",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Pristiq"
+    ]
+  },
+  {
+    "nome": "Duloxetina",
+    "dosagemSugerida": "30mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Cymbalta",
+      "Duloxetina",
+      "Velija"
+    ]
+  },
+  {
+    "nome": "Duloxetina",
+    "dosagemSugerida": "60mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Cymbalta",
+      "Duloxetina"
+    ]
+  },
+  {
+    "nome": "Escitalopram",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Lexapro",
+      "Escitalopram",
+      "Recital"
+    ]
+  },
+  {
+    "nome": "Escitalopram",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Lexapro"
+    ]
+  },
+  {
+    "nome": "Fluoxetina",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Prozac",
+      "Fluoxetina",
+      "Verotina"
+    ]
+  },
+  {
+    "nome": "Fluoxetina",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Prozac"
+    ]
+  },
+  {
+    "nome": "Mirtazapina",
+    "dosagemSugerida": "15mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Remeron",
+      "Mirtazapina"
+    ]
+  },
+  {
+    "nome": "Mirtazapina",
+    "dosagemSugerida": "30mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Remeron",
+      "Mirtazapina"
+    ]
+  },
+  {
+    "nome": "Nortriptilina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Pamelor",
+      "Nortriptilina"
+    ]
+  },
+  {
+    "nome": "Nortriptilina",
+    "dosagemSugerida": "50mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Pamelor"
+    ]
+  },
+  {
+    "nome": "Paroxetina",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Pondera",
+      "Aropax",
+      "Paroxetina"
+    ]
+  },
+  {
+    "nome": "Paroxetina",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Pondera"
+    ]
+  },
+  {
+    "nome": "Sertralina",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Zoloft",
+      "Sertralina",
+      "Novativ"
+    ]
+  },
+  {
+    "nome": "Sertralina",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Zoloft",
+      "Sertralina"
+    ]
+  },
+  {
+    "nome": "Trazodona",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Donaren",
+      "Trazodona"
+    ]
+  },
+  {
+    "nome": "Trazodona",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Donaren"
+    ]
+  },
+  {
+    "nome": "Venlafaxina",
+    "dosagemSugerida": "75mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Efectin",
+      "Venlafaxina"
+    ]
+  },
+  {
+    "nome": "Venlafaxina",
+    "dosagemSugerida": "150mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Efectin XR"
+    ]
+  },
+  {
+    "nome": "Vortioxetina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Brintellix"
+    ]
+  },
+  {
+    "nome": "Vortioxetina",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidepressivo",
+    "comerciais": [
+      "Brintellix"
+    ]
+  },
+  {
+    "nome": "Acarbose",
+    "dosagemSugerida": "50mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Glucobay"
+    ]
+  },
+  {
+    "nome": "Acarbose",
+    "dosagemSugerida": "100mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Glucobay"
+    ]
+  },
+  {
+    "nome": "Dapagliflozina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Forxiga"
+    ]
+  },
+  {
+    "nome": "Dulaglutida",
+    "dosagemSugerida": "1.5mg",
+    "frequencia": "1 vez por semana",
+    "intervaloHoras": 168,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Trulicity"
+    ]
+  },
+  {
+    "nome": "Empagliflozina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Jardiance"
+    ]
+  },
+  {
+    "nome": "Empagliflozina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Jardiance"
+    ]
+  },
+  {
+    "nome": "Glibenclamida",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Daonil",
+      "Glibenil"
+    ]
+  },
+  {
+    "nome": "Gliclazida",
+    "dosagemSugerida": "30mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Diamicron",
+      "Glycon"
+    ]
+  },
+  {
+    "nome": "Gliclazida",
+    "dosagemSugerida": "60mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Diamicron MR"
+    ]
+  },
+  {
+    "nome": "Insulina Asparte",
+    "dosagemSugerida": "100UI/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "NovoRapid"
+    ]
+  },
+  {
+    "nome": "Insulina Degludeca",
+    "dosagemSugerida": "100UI/ml",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Tresiba"
+    ]
+  },
+  {
+    "nome": "Insulina Glargina",
+    "dosagemSugerida": "100UI/ml",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Lantus",
+      "Basaglar",
+      "Toujeo"
+    ]
+  },
+  {
+    "nome": "Insulina Lispro",
+    "dosagemSugerida": "100UI/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Humalog"
+    ]
+  },
+  {
+    "nome": "Insulina NPH",
+    "dosagemSugerida": "100UI/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Humulin N",
+      "Novolin N"
+    ]
+  },
+  {
+    "nome": "Insulina Regular",
+    "dosagemSugerida": "100UI/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Humulin R",
+      "Novolin R"
+    ]
+  },
+  {
+    "nome": "Liraglutida",
+    "dosagemSugerida": "6mg/ml",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Victoza",
+      "Saxenda"
+    ]
+  },
+  {
+    "nome": "Metformina",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Glifage",
+      "Metformil",
+      "Dimefor"
+    ]
+  },
+  {
+    "nome": "Metformina",
+    "dosagemSugerida": "850mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Glifage",
+      "Metformil"
+    ]
+  },
+  {
+    "nome": "Metformina",
+    "dosagemSugerida": "1g",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Glifage XR"
+    ]
+  },
+  {
+    "nome": "Pioglitazona",
+    "dosagemSugerida": "15mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Actos",
+      "Pioglit"
+    ]
+  },
+  {
+    "nome": "Pioglitazona",
+    "dosagemSugerida": "30mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Actos"
+    ]
+  },
+  {
+    "nome": "Repaglinida",
+    "dosagemSugerida": "1mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "NovoNorm"
+    ]
+  },
+  {
+    "nome": "Repaglinida",
+    "dosagemSugerida": "2mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "NovoNorm"
+    ]
+  },
+  {
+    "nome": "Sitagliptina",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Januvia",
+      "Stalag"
+    ]
+  },
+  {
+    "nome": "Sitagliptina",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antidiabético",
+    "comerciais": [
+      "Januvia"
+    ]
+  },
+  {
+    "nome": "Aprepitanto",
+    "dosagemSugerida": "125mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antiemético",
+    "comerciais": [
+      "Emend"
+    ]
+  },
+  {
+    "nome": "Bromoprida",
+    "dosagemSugerida": "10mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Antiemético",
+    "comerciais": [
+      "Digesan"
+    ]
+  },
+  {
+    "nome": "Dimenidrinato",
+    "dosagemSugerida": "50mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Antiemético",
+    "comerciais": [
+      "Dramin"
+    ]
+  },
+  {
+    "nome": "Domperidona",
+    "dosagemSugerida": "10mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Antiemético",
+    "comerciais": [
+      "Peridal",
+      "Motilium"
+    ]
+  },
+  {
+    "nome": "Granisetrona",
+    "dosagemSugerida": "1mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antiemético",
+    "comerciais": [
+      "Kytril"
+    ]
+  },
+  {
+    "nome": "Metoclopramida",
+    "dosagemSugerida": "10mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Antiemético",
+    "comerciais": [
+      "Plasil",
+      "Digesan"
+    ]
+  },
+  {
+    "nome": "Ondansetrona",
+    "dosagemSugerida": "8mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Antiemético",
+    "comerciais": [
+      "Zofran",
+      "Vonau",
+      "Ondansetrona"
+    ]
+  },
+  {
+    "nome": "Ondansetrona",
+    "dosagemSugerida": "4mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Antiemético",
+    "comerciais": [
+      "Zofran",
+      "Vonau"
+    ]
+  },
+  {
+    "nome": "Drotaverina",
+    "dosagemSugerida": "40mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiespasmódico",
+    "comerciais": [
+      "Drotaverina"
+    ]
+  },
+  {
+    "nome": "Escopolamina (Buscopan)",
+    "dosagemSugerida": "10mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiespasmódico",
+    "comerciais": [
+      "Buscopan"
+    ]
+  },
+  {
+    "nome": "Escopolamina + Dipirona",
+    "dosagemSugerida": "10mg + 250mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiespasmódico",
+    "comerciais": [
+      "Buscopan Composto"
+    ]
+  },
+  {
+    "nome": "Hioscina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiespasmódico",
+    "comerciais": [
+      "Hioscina"
+    ]
+  },
+  {
+    "nome": "Mebeverina",
+    "dosagemSugerida": "200mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiespasmódico",
+    "comerciais": [
+      "Mebeverina"
+    ]
+  },
+  {
+    "nome": "Papaverina",
+    "dosagemSugerida": "100mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiespasmódico",
+    "comerciais": [
+      "Papaverina"
+    ]
+  },
+  {
+    "nome": "Anfotericina B",
+    "dosagemSugerida": "50mg injetável",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Antifúngico",
+    "comerciais": [
+      "Anforicin"
+    ]
+  },
+  {
+    "nome": "Caspofungina",
+    "dosagemSugerida": "50mg injetável",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antifúngico",
+    "comerciais": [
+      "Cancidas"
+    ]
+  },
+  {
+    "nome": "Cetoconazol creme",
+    "dosagemSugerida": "2%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antifúngico",
+    "comerciais": [
+      "Cetoconazol"
+    ]
+  },
+  {
+    "nome": "Cetoconazol shampoo",
+    "dosagemSugerida": "2%",
+    "frequencia": "2 vezes por semana",
+    "intervaloHoras": 84,
+    "categoria": "Antifúngico",
+    "comerciais": [
+      "Cetoconazol",
+      "Ketazol"
+    ]
+  },
+  {
+    "nome": "Fluconazol",
+    "dosagemSugerida": "150mg",
+    "frequencia": "dose única",
+    "intervaloHoras": 0,
+    "categoria": "Antifúngico",
+    "comerciais": [
+      "Zoltec",
+      "Fluconazol",
+      "Zalcan"
+    ]
+  },
+  {
+    "nome": "Fluconazol",
+    "dosagemSugerida": "200mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antifúngico",
+    "comerciais": [
+      "Zoltec",
+      "Fluconazol"
+    ]
+  },
+  {
+    "nome": "Itraconazol",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antifúngico",
+    "comerciais": [
+      "Sporanox",
+      "Itraconazol"
+    ]
+  },
+  {
+    "nome": "Miconazol creme",
+    "dosagemSugerida": "2%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antifúngico",
+    "comerciais": [
+      "Miconazol"
+    ]
+  },
+  {
+    "nome": "Nistatina suspensão",
+    "dosagemSugerida": "100000UI/ml",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Antifúngico",
+    "comerciais": [
+      "Micostatin"
+    ]
+  },
+  {
+    "nome": "Terbinafina creme",
+    "dosagemSugerida": "1%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antifúngico",
+    "comerciais": [
+      "Lamisil"
+    ]
+  },
+  {
+    "nome": "Alopurinol",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antigotoso",
+    "comerciais": [
+      "Zyloric",
+      "Alopurinol",
+      "Purinol"
+    ]
+  },
+  {
+    "nome": "Alopurinol",
+    "dosagemSugerida": "300mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antigotoso",
+    "comerciais": [
+      "Zyloric",
+      "Alopurinol"
+    ]
+  },
+  {
+    "nome": "Benzbromarona",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antigotoso",
+    "comerciais": [
+      "Benzbromarona"
+    ]
+  },
+  {
+    "nome": "Colchicina",
+    "dosagemSugerida": "0.5mg",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Antigotoso",
+    "comerciais": [
+      "Colchis"
+    ]
+  },
+  {
+    "nome": "Febuxostate",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antigotoso",
+    "comerciais": [
+      "Febux"
+    ]
+  },
+  {
+    "nome": "Febuxostate",
+    "dosagemSugerida": "80mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antigotoso",
+    "comerciais": [
+      "Febux"
+    ]
+  },
+  {
+    "nome": "Albendazol",
+    "dosagemSugerida": "400mg",
+    "frequencia": "dose única",
+    "intervaloHoras": 0,
+    "categoria": "Antiparasitário",
+    "comerciais": [
+      "Zentel",
+      "Albendazol"
+    ]
+  },
+  {
+    "nome": "Artemeter + Lumefantrina",
+    "dosagemSugerida": "20mg + 120mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiparasitário",
+    "comerciais": [
+      "Riamet",
+      "Coartem"
+    ]
+  },
+  {
+    "nome": "Cloroquina",
+    "dosagemSugerida": "150mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antiparasitário",
+    "comerciais": [
+      "Cloroquina"
+    ]
+  },
+  {
+    "nome": "Ivermectina",
+    "dosagemSugerida": "6mg",
+    "frequencia": "dose única",
+    "intervaloHoras": 0,
+    "categoria": "Antiparasitário",
+    "comerciais": [
+      "Ivermec",
+      "Stromectol",
+      "Revectina"
+    ]
+  },
+  {
+    "nome": "Mebendazol",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiparasitário",
+    "comerciais": [
+      "Pantelmin",
+      "Mebendazol"
+    ]
+  },
+  {
+    "nome": "Metronidazol",
+    "dosagemSugerida": "250mg",
+    "frequencia": "8 em 8 horas",
+    "intervaloHoras": 8,
+    "categoria": "Antiparasitário",
+    "comerciais": [
+      "Flagyl"
+    ]
+  },
+  {
+    "nome": "Nitazoxanida",
+    "dosagemSugerida": "500mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antiparasitário",
+    "comerciais": [
+      "Annita"
+    ]
+  },
+  {
+    "nome": "Praziquantel",
+    "dosagemSugerida": "600mg",
+    "frequencia": "dose única",
+    "intervaloHoras": 0,
+    "categoria": "Antiparasitário",
+    "comerciais": [
+      "Cestox",
+      "Praziquantel"
+    ]
+  },
+  {
+    "nome": "Secnidazol",
+    "dosagemSugerida": "1g",
+    "frequencia": "dose única",
+    "intervaloHoras": 0,
+    "categoria": "Antiparasitário",
+    "comerciais": [
+      "Secnidazol"
+    ]
+  },
+  {
+    "nome": "Tiabendazol",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiparasitário",
+    "comerciais": [
+      "Tiabendazol"
+    ]
+  },
+  {
+    "nome": "Amantadina",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Mantidan"
+    ]
+  },
+  {
+    "nome": "Benztropina",
+    "dosagemSugerida": "1mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Mesilato"
+    ]
+  },
+  {
+    "nome": "Biperideno",
+    "dosagemSugerida": "2mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Akineton"
+    ]
+  },
+  {
+    "nome": "Biperideno",
+    "dosagemSugerida": "4mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Akineton"
+    ]
+  },
+  {
+    "nome": "Entacapona",
+    "dosagemSugerida": "200mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Comtan"
+    ]
+  },
+  {
+    "nome": "Levodopa + Benserazida",
+    "dosagemSugerida": "200mg + 50mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Prolopa"
+    ]
+  },
+  {
+    "nome": "Levodopa + Benserazida",
+    "dosagemSugerida": "100mg + 25mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Prolopa"
+    ]
+  },
+  {
+    "nome": "Levodopa + Carbidopa",
+    "dosagemSugerida": "250mg + 25mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Sinemet"
+    ]
+  },
+  {
+    "nome": "Levodopa + Carbidopa",
+    "dosagemSugerida": "200mg + 50mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Sinemet CR"
+    ]
+  },
+  {
+    "nome": "Pramipexol",
+    "dosagemSugerida": "0.25mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Sifrol",
+      "Pramipexol"
+    ]
+  },
+  {
+    "nome": "Pramipexol",
+    "dosagemSugerida": "0.5mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Sifrol"
+    ]
+  },
+  {
+    "nome": "Pramipexol",
+    "dosagemSugerida": "1mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Sifrol"
+    ]
+  },
+  {
+    "nome": "Rasagilina",
+    "dosagemSugerida": "1mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Azilect",
+      "Rasagilina"
+    ]
+  },
+  {
+    "nome": "Rotigotina",
+    "dosagemSugerida": "2mg adesivo",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Neupro"
+    ]
+  },
+  {
+    "nome": "Selegilina",
+    "dosagemSugerida": "5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Jumexil",
+      "Selegilina"
+    ]
+  },
+  {
+    "nome": "Tolcapona",
+    "dosagemSugerida": "100mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiparkinsoniano",
+    "comerciais": [
+      "Tasmar"
+    ]
+  },
+  {
+    "nome": "Cilostazol",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiplaquetário",
+    "comerciais": [
+      "Cebralat",
+      "Cilostazol"
+    ]
+  },
+  {
+    "nome": "Clopidogrel",
+    "dosagemSugerida": "75mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antiplaquetário",
+    "comerciais": [
+      "Plavix",
+      "Clopidogrel",
+      "Iscover"
+    ]
+  },
+  {
+    "nome": "Dipiridamol",
+    "dosagemSugerida": "75mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Antiplaquetário",
+    "comerciais": [
+      "Persantin"
+    ]
+  },
+  {
+    "nome": "Ticagrelor",
+    "dosagemSugerida": "90mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiplaquetário",
+    "comerciais": [
+      "Brilinta"
+    ]
+  },
+  {
+    "nome": "Ácido Acetilsalicílico (AAS)",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antiplaquetário",
+    "comerciais": [
+      "AAS Infantil",
+      "Aspirina Prevent"
+    ]
+  },
+  {
+    "nome": "Ácido Acetilsalicílico (AAS)",
+    "dosagemSugerida": "81mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antiplaquetário",
+    "comerciais": [
+      "AAS"
+    ]
+  },
+  {
+    "nome": "Aripiprazol",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Abilify",
+      "Aripiprazol"
+    ]
+  },
+  {
+    "nome": "Aripiprazol",
+    "dosagemSugerida": "15mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Abilify",
+      "Aripiprazol"
+    ]
+  },
+  {
+    "nome": "Aripiprazol",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Abilify"
+    ]
+  },
+  {
+    "nome": "Clozapina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Leponex",
+      "Clozapina"
+    ]
+  },
+  {
+    "nome": "Clozapina",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Leponex"
+    ]
+  },
+  {
+    "nome": "Haloperidol",
+    "dosagemSugerida": "1mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Haldol",
+      "Haloperidol"
+    ]
+  },
+  {
+    "nome": "Haloperidol",
+    "dosagemSugerida": "5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Haldol"
+    ]
+  },
+  {
+    "nome": "Lurasidona",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Latuda"
+    ]
+  },
+  {
+    "nome": "Lurasidona",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Latuda"
+    ]
+  },
+  {
+    "nome": "Olanzapina",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Zyprexa",
+      "Olanzapina",
+      "Lanap"
+    ]
+  },
+  {
+    "nome": "Olanzapina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Zyprexa",
+      "Lanap"
+    ]
+  },
+  {
+    "nome": "Paliperidona",
+    "dosagemSugerida": "3mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Invega"
+    ]
+  },
+  {
+    "nome": "Paliperidona",
+    "dosagemSugerida": "6mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Invega"
+    ]
+  },
+  {
+    "nome": "Quetiapina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Seroquel",
+      "Quetiapina",
+      "Quetin"
+    ]
+  },
+  {
+    "nome": "Quetiapina",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Seroquel",
+      "Quetiapina"
+    ]
+  },
+  {
+    "nome": "Quetiapina",
+    "dosagemSugerida": "200mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Seroquel"
+    ]
+  },
+  {
+    "nome": "Quetiapina",
+    "dosagemSugerida": "300mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Seroquel XR"
+    ]
+  },
+  {
+    "nome": "Risperidona",
+    "dosagemSugerida": "1mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Risperdal",
+      "Risperidona",
+      "Risperin"
+    ]
+  },
+  {
+    "nome": "Risperidona",
+    "dosagemSugerida": "2mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Risperdal",
+      "Risperidona"
+    ]
+  },
+  {
+    "nome": "Risperidona",
+    "dosagemSugerida": "3mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Risperdal"
+    ]
+  },
+  {
+    "nome": "Ziprasidona",
+    "dosagemSugerida": "40mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Geodon"
+    ]
+  },
+  {
+    "nome": "Ziprasidona",
+    "dosagemSugerida": "80mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antipsicótico",
+    "comerciais": [
+      "Geodon"
+    ]
+  },
+  {
+    "nome": "Aciclovir",
+    "dosagemSugerida": "200mg",
+    "frequencia": "5 vezes ao dia",
+    "intervaloHoras": 4,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Zovirax",
+      "Aciclovir"
+    ]
+  },
+  {
+    "nome": "Aciclovir",
+    "dosagemSugerida": "400mg",
+    "frequencia": "5 vezes ao dia",
+    "intervaloHoras": 4,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Zovirax"
+    ]
+  },
+  {
+    "nome": "Aciclovir creme",
+    "dosagemSugerida": "5%",
+    "frequencia": "5 vezes ao dia",
+    "intervaloHoras": 4,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Zovirax creme"
+    ]
+  },
+  {
+    "nome": "Daclatasvir",
+    "dosagemSugerida": "60mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Daklinza"
+    ]
+  },
+  {
+    "nome": "Entecavir",
+    "dosagemSugerida": "0.5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Baraclude"
+    ]
+  },
+  {
+    "nome": "Lamivudina",
+    "dosagemSugerida": "150mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Lamivudina"
+    ]
+  },
+  {
+    "nome": "Nirmatrelvir + Ritonavir (Paxlovid)",
+    "dosagemSugerida": "300mg + 100mg",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Paxlovid"
+    ]
+  },
+  {
+    "nome": "Oseltamivir (Tamiflu)",
+    "dosagemSugerida": "75mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Tamiflu",
+      "Oseltamivir"
+    ]
+  },
+  {
+    "nome": "Sofosbuvir",
+    "dosagemSugerida": "400mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Sovaldi"
+    ]
+  },
+  {
+    "nome": "Tenofovir",
+    "dosagemSugerida": "300mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Tenofovir"
+    ]
+  },
+  {
+    "nome": "Valaciclovir",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Valaciclovir",
+      "Herpesil"
+    ]
+  },
+  {
+    "nome": "Valaciclovir",
+    "dosagemSugerida": "1g",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Antiviral",
+    "comerciais": [
+      "Valaciclovir"
+    ]
+  },
+  {
+    "nome": "Atenolol",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Atenol",
+      "Angipress"
+    ]
+  },
+  {
+    "nome": "Atenolol",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Atenol",
+      "Angipress"
+    ]
+  },
+  {
+    "nome": "Atenolol",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Atenol"
+    ]
+  },
+  {
+    "nome": "Bisoprolol",
+    "dosagemSugerida": "2.5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Concor",
+      "Bisoprolol"
+    ]
+  },
+  {
+    "nome": "Bisoprolol",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Concor",
+      "Bisoprolol"
+    ]
+  },
+  {
+    "nome": "Bisoprolol",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Concor"
+    ]
+  },
+  {
+    "nome": "Carvedilol",
+    "dosagemSugerida": "6.25mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Coreg",
+      "Carvedilol"
+    ]
+  },
+  {
+    "nome": "Carvedilol",
+    "dosagemSugerida": "12.5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Coreg",
+      "Carvedilol"
+    ]
+  },
+  {
+    "nome": "Carvedilol",
+    "dosagemSugerida": "25mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Coreg"
+    ]
+  },
+  {
+    "nome": "Metoprolol",
+    "dosagemSugerida": "50mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Selozok",
+      "Metoprolol"
+    ]
+  },
+  {
+    "nome": "Metoprolol",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Selozok",
+      "Betaloc"
+    ]
+  },
+  {
+    "nome": "Metoprolol",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Selozok"
+    ]
+  },
+  {
+    "nome": "Nebivolol",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Nebilet",
+      "Lobivon"
+    ]
+  },
+  {
+    "nome": "Propranolol",
+    "dosagemSugerida": "40mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Inderal"
+    ]
+  },
+  {
+    "nome": "Propranolol",
+    "dosagemSugerida": "80mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Inderal"
+    ]
+  },
+  {
+    "nome": "Sotalol",
+    "dosagemSugerida": "80mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Sotacor"
+    ]
+  },
+  {
+    "nome": "Sotalol",
+    "dosagemSugerida": "160mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Betabloqueador",
+    "comerciais": [
+      "Sotacor"
+    ]
+  },
+  {
+    "nome": "Budesonida + Formoterol spray",
+    "dosagemSugerida": "200mcg + 6mcg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Symbicort"
+    ]
+  },
+  {
+    "nome": "Budesonida + Formoterol spray",
+    "dosagemSugerida": "400mcg + 12mcg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Symbicort"
+    ]
+  },
+  {
+    "nome": "Budesonida spray",
+    "dosagemSugerida": "200mcg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Busonid",
+      "Budecort"
+    ]
+  },
+  {
+    "nome": "Fenoterol + Ipratrópio spray",
+    "dosagemSugerida": "200mcg + 40mcg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Berodual"
+    ]
+  },
+  {
+    "nome": "Fenoterol spray",
+    "dosagemSugerida": "200mcg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Berotec"
+    ]
+  },
+  {
+    "nome": "Fluticasona + Salmeterol spray",
+    "dosagemSugerida": "250mcg + 50mcg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Seretide"
+    ]
+  },
+  {
+    "nome": "Fluticasona + Salmeterol spray",
+    "dosagemSugerida": "500mcg + 50mcg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Seretide"
+    ]
+  },
+  {
+    "nome": "Formoterol spray",
+    "dosagemSugerida": "12mcg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Foradil",
+      "Aerolizador"
+    ]
+  },
+  {
+    "nome": "Ipratrópio spray",
+    "dosagemSugerida": "20mcg",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Atrovent"
+    ]
+  },
+  {
+    "nome": "Montelucaste",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Singulair",
+      "Montelucaste",
+      "Monlev"
+    ]
+  },
+  {
+    "nome": "Salbutamol (Albuterol) spray",
+    "dosagemSugerida": "100mcg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Aerolin",
+      "Aerodini",
+      "Budecort"
+    ]
+  },
+  {
+    "nome": "Teofilina",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Talofilina"
+    ]
+  },
+  {
+    "nome": "Teofilina",
+    "dosagemSugerida": "200mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Talofilina"
+    ]
+  },
+  {
+    "nome": "Tiotrópio spray",
+    "dosagemSugerida": "18mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Broncodilatador",
+    "comerciais": [
+      "Spiriva"
+    ]
+  },
+  {
+    "nome": "Amiodarona",
+    "dosagemSugerida": "200mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Atlansil",
+      "Amiodarona",
+      "Ancoron"
+    ]
+  },
+  {
+    "nome": "Digital (Digoxina)",
+    "dosagemSugerida": "0.25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Digoxina",
+      "Lanoxin"
+    ]
+  },
+  {
+    "nome": "Digital (Digoxina)",
+    "dosagemSugerida": "0.125mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Digoxina",
+      "Lanoxin"
+    ]
+  },
+  {
+    "nome": "Digitálico (Digitoxina)",
+    "dosagemSugerida": "0.1mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Digitoxina"
+    ]
+  },
+  {
+    "nome": "Diltiazem",
+    "dosagemSugerida": "60mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Balcor",
+      "Diltiazem"
+    ]
+  },
+  {
+    "nome": "Diltiazem",
+    "dosagemSugerida": "120mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Balcor CD"
+    ]
+  },
+  {
+    "nome": "Espironolactona",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Aldactone"
+    ]
+  },
+  {
+    "nome": "Sacubitril + Valsartana",
+    "dosagemSugerida": "24mg + 26mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Entresto"
+    ]
+  },
+  {
+    "nome": "Sacubitril + Valsartana",
+    "dosagemSugerida": "49mg + 51mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Entresto"
+    ]
+  },
+  {
+    "nome": "Sacubitril + Valsartana",
+    "dosagemSugerida": "97mg + 103mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Entresto"
+    ]
+  },
+  {
+    "nome": "Verapamil",
+    "dosagemSugerida": "80mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Dilacoron",
+      "Verapamil"
+    ]
+  },
+  {
+    "nome": "Verapamil",
+    "dosagemSugerida": "120mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Cardiotônico",
+    "comerciais": [
+      "Dilacoron SR"
+    ]
+  },
+  {
+    "nome": "Cetotifeno colírio",
+    "dosagemSugerida": "0.25mg/ml",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Colírio/Otológico",
+    "comerciais": [
+      "Zaditen colírio"
+    ]
+  },
+  {
+    "nome": "Ciprofloxacino + Dexametasona colírio",
+    "dosagemSugerida": "3mg + 1mg/ml",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Colírio/Otológico",
+    "comerciais": [
+      "Ciprodex"
+    ]
+  },
+  {
+    "nome": "Ciprofloxacino otológico",
+    "dosagemSugerida": "0.3%",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Colírio/Otológico",
+    "comerciais": [
+      "Cipro otológico"
+    ]
+  },
+  {
+    "nome": "Dexametasona + Neomicina colírio",
+    "dosagemSugerida": "1mg + 5mg/ml",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Colírio/Otológico",
+    "comerciais": [
+      "Maxitrol"
+    ]
+  },
+  {
+    "nome": "Dexametasona + Neomicina pomada oftálmica",
+    "dosagemSugerida": "1mg + 5mg/g",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Colírio/Otológico",
+    "comerciais": [
+      "Maxitrol pomada"
+    ]
+  },
+  {
+    "nome": "Lágrima Artificial",
+    "dosagemSugerida": "1 gota",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Colírio/Otológico",
+    "comerciais": [
+      "Lacrima Plus",
+      "Systane",
+      "Hylo Comod"
+    ]
+  },
+  {
+    "nome": "Moxifloxacino colírio",
+    "dosagemSugerida": "0.5%",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Colírio/Otológico",
+    "comerciais": [
+      "Vigamox",
+      "Moxifloxacino"
+    ]
+  },
+  {
+    "nome": "Olopatadina colírio",
+    "dosagemSugerida": "0.1%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Colírio/Otológico",
+    "comerciais": [
+      "Patanol",
+      "Olopatadina"
+    ]
+  },
+  {
+    "nome": "Tobramicina colírio",
+    "dosagemSugerida": "0.3%",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Colírio/Otológico",
+    "comerciais": [
+      "Tobrex",
+      "Tobramicina"
+    ]
+  },
+  {
+    "nome": "Betametasona",
+    "dosagemSugerida": "2mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Celestone",
+      "Betametasona"
+    ]
+  },
+  {
+    "nome": "Betametasona creme",
+    "dosagemSugerida": "0.1%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Diprosone"
+    ]
+  },
+  {
+    "nome": "Budesonida spray",
+    "dosagemSugerida": "32mcg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Busonid",
+      "Budecort"
+    ]
+  },
+  {
+    "nome": "Budesonida spray",
+    "dosagemSugerida": "64mcg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Busonid"
+    ]
+  },
+  {
+    "nome": "Deflazacorte",
+    "dosagemSugerida": "6mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Calcort",
+      "Deflazacorte"
+    ]
+  },
+  {
+    "nome": "Deflazacorte",
+    "dosagemSugerida": "30mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Calcort"
+    ]
+  },
+  {
+    "nome": "Dexametasona",
+    "dosagemSugerida": "4mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Decadron",
+      "Dexametasona"
+    ]
+  },
+  {
+    "nome": "Dexametasona",
+    "dosagemSugerida": "8mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Decadron"
+    ]
+  },
+  {
+    "nome": "Fluticasona spray",
+    "dosagemSugerida": "50mcg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Flixonase",
+      "Fluticasona"
+    ]
+  },
+  {
+    "nome": "Fluticasona spray",
+    "dosagemSugerida": "250mcg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Flixotide"
+    ]
+  },
+  {
+    "nome": "Hidrocortisona",
+    "dosagemSugerida": "20mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Hydrocort"
+    ]
+  },
+  {
+    "nome": "Hidrocortisona pomada",
+    "dosagemSugerida": "1%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Berlison",
+      "Hidrocortisona"
+    ]
+  },
+  {
+    "nome": "Prednisolona",
+    "dosagemSugerida": "3mg/ml",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Predsim",
+      "Prednisolona"
+    ]
+  },
+  {
+    "nome": "Prednisona",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Meticorten",
+      "Prednisona"
+    ]
+  },
+  {
+    "nome": "Prednisona",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Corticosteroide",
+    "comerciais": [
+      "Meticorten"
+    ]
+  },
+  {
+    "nome": "Dexametasona injetável",
+    "dosagemSugerida": "4mg/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Cuidados Paliativos",
+    "comerciais": [
+      "Decadron injetável"
+    ]
+  },
+  {
+    "nome": "Furosemida injetável",
+    "dosagemSugerida": "10mg/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Cuidados Paliativos",
+    "comerciais": [
+      "Lasix injetável"
+    ]
+  },
+  {
+    "nome": "Haloperidol gotas",
+    "dosagemSugerida": "2mg/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Cuidados Paliativos",
+    "comerciais": [
+      "Haldol gotas"
+    ]
+  },
+  {
+    "nome": "Hioscina (Escopolamina) injetável",
+    "dosagemSugerida": "20mg/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Cuidados Paliativos",
+    "comerciais": [
+      "Buscopan injetável"
+    ]
+  },
+  {
+    "nome": "Metadona",
+    "dosagemSugerida": "10mg",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Cuidados Paliativos",
+    "comerciais": [
+      "Metedon"
+    ]
+  },
+  {
+    "nome": "Midazolam injetável",
+    "dosagemSugerida": "5mg/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Cuidados Paliativos",
+    "comerciais": [
+      "Dormonid injetável"
+    ]
+  },
+  {
+    "nome": "Morfina 10mg/ml solução",
+    "dosagemSugerida": "10mg/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Cuidados Paliativos",
+    "comerciais": [
+      "Dimorf oral"
+    ]
+  },
+  {
+    "nome": "Morfina sulfato",
+    "dosagemSugerida": "30mg liberação prolongada",
+    "frequencia": "12 em 12 horas",
+    "intervaloHoras": 12,
+    "categoria": "Cuidados Paliativos",
+    "comerciais": [
+      "Dimorf LC"
+    ]
+  },
+  {
+    "nome": "Octreotida",
+    "dosagemSugerida": "0.1mg/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Cuidados Paliativos",
+    "comerciais": [
+      "Sandostatin"
+    ]
+  },
+  {
+    "nome": "Buprenorfina + Naloxona",
+    "dosagemSugerida": "2mg + 0.5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Dependência Química",
+    "comerciais": [
+      "Suboxone"
+    ]
+  },
+  {
+    "nome": "Buprenorfina + Naloxona",
+    "dosagemSugerida": "8mg + 2mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Dependência Química",
+    "comerciais": [
+      "Suboxone"
+    ]
+  },
+  {
+    "nome": "Naltrexona",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Dependência Química",
+    "comerciais": [
+      "Revia",
+      "Naltrexona"
+    ]
+  },
+  {
+    "nome": "Naltrexona + Bupropiona",
+    "dosagemSugerida": "8mg + 90mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dependência Química",
+    "comerciais": [
+      "Contrave"
+    ]
+  },
+  {
+    "nome": "Vareniclina",
+    "dosagemSugerida": "0.5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dependência Química",
+    "comerciais": [
+      "Champix"
+    ]
+  },
+  {
+    "nome": "Vareniclina",
+    "dosagemSugerida": "1mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dependência Química",
+    "comerciais": [
+      "Champix"
+    ]
+  },
+  {
+    "nome": "Aciclovir creme",
+    "dosagemSugerida": "5%",
+    "frequencia": "5 vezes ao dia",
+    "intervaloHoras": 4,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Zovirax creme"
+    ]
+  },
+  {
+    "nome": "Adapaleno gel",
+    "dosagemSugerida": "0.1%",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Differin"
+    ]
+  },
+  {
+    "nome": "Betametasona + Gentamicina creme",
+    "dosagemSugerida": "0.5mg + 1mg/g",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Diprosone G"
+    ]
+  },
+  {
+    "nome": "Betametasona + Ácido Salicílico pomada",
+    "dosagemSugerida": "0.5mg + 30mg/g",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Diprosalic"
+    ]
+  },
+  {
+    "nome": "Betametasona creme",
+    "dosagemSugerida": "0.1%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Diprosone",
+      "Betametasona"
+    ]
+  },
+  {
+    "nome": "Cetoconazol creme",
+    "dosagemSugerida": "2%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Cetoconazol creme"
+    ]
+  },
+  {
+    "nome": "Clobetasol creme",
+    "dosagemSugerida": "0.05%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Psorex",
+      "Clob-X"
+    ]
+  },
+  {
+    "nome": "Hidrocortisona creme",
+    "dosagemSugerida": "1%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Berlison",
+      "Hidrocortisona"
+    ]
+  },
+  {
+    "nome": "Isotretinoína gel",
+    "dosagemSugerida": "0.05%",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Isotrex",
+      "Vitacid"
+    ]
+  },
+  {
+    "nome": "Mometasona creme",
+    "dosagemSugerida": "0.1%",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Elocom",
+      "Mometasona"
+    ]
+  },
+  {
+    "nome": "Neomicina + Bacitracina pomada",
+    "dosagemSugerida": "5mg + 250UI/g",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Nebacetin",
+      "Pomada"
+    ]
+  },
+  {
+    "nome": "Permetrina creme",
+    "dosagemSugerida": "5%",
+    "frequencia": "dose única",
+    "intervaloHoras": 0,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Kwell",
+      "Permetrina",
+      "Escabin"
+    ]
+  },
+  {
+    "nome": "Permetrina loção",
+    "dosagemSugerida": "1%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Kwell loção"
+    ]
+  },
+  {
+    "nome": "Pimecrolimo creme",
+    "dosagemSugerida": "1%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Elidel"
+    ]
+  },
+  {
+    "nome": "Sulfadiazina de Prata creme",
+    "dosagemSugerida": "1%",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Dermazine"
+    ]
+  },
+  {
+    "nome": "Tacrolimo pomada",
+    "dosagemSugerida": "0.1%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Protopic"
+    ]
+  },
+  {
+    "nome": "Ureia creme",
+    "dosagemSugerida": "10%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Ureadin",
+      "Ureia"
+    ]
+  },
+  {
+    "nome": "Ácido Azelaico gel",
+    "dosagemSugerida": "15%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Azelan",
+      "Finacea"
+    ]
+  },
+  {
+    "nome": "Ácido Fusídico creme",
+    "dosagemSugerida": "2%",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Fucidin",
+      "Verutex"
+    ]
+  },
+  {
+    "nome": "Ácido Salicílico pomada",
+    "dosagemSugerida": "5%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Dermatológico",
+    "comerciais": [
+      "Ácido Salicílico"
+    ]
+  },
+  {
+    "nome": "Sildenafila",
+    "dosagemSugerida": "25mg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Disfunção Erétil",
+    "comerciais": [
+      "Viagra",
+      "Sildenafila",
+      "Penegra"
+    ]
+  },
+  {
+    "nome": "Sildenafila",
+    "dosagemSugerida": "50mg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Disfunção Erétil",
+    "comerciais": [
+      "Viagra",
+      "Sildenafila"
+    ]
+  },
+  {
+    "nome": "Sildenafila",
+    "dosagemSugerida": "100mg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Disfunção Erétil",
+    "comerciais": [
+      "Viagra"
+    ]
+  },
+  {
+    "nome": "Tadalafila",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Disfunção Erétil",
+    "comerciais": [
+      "Cialis",
+      "Tadalafila",
+      "Lili"
+    ]
+  },
+  {
+    "nome": "Tadalafila",
+    "dosagemSugerida": "20mg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Disfunção Erétil",
+    "comerciais": [
+      "Cialis"
+    ]
+  },
+  {
+    "nome": "Vardenafila",
+    "dosagemSugerida": "10mg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Disfunção Erétil",
+    "comerciais": [
+      "Levitra",
+      "Vardenafila"
+    ]
+  },
+  {
+    "nome": "Vardenafila",
+    "dosagemSugerida": "20mg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Disfunção Erétil",
+    "comerciais": [
+      "Levitra"
+    ]
+  },
+  {
+    "nome": "Amilorida",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Diuril"
+    ]
+  },
+  {
+    "nome": "Clortalidona",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Higroton"
+    ]
+  },
+  {
+    "nome": "Clortalidona",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Higroton"
+    ]
+  },
+  {
+    "nome": "Espironolactona",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Aldactone",
+      "Espironolactona"
+    ]
+  },
+  {
+    "nome": "Espironolactona",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Aldactone",
+      "Espironolactona"
+    ]
+  },
+  {
+    "nome": "Espironolactona",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Aldactone"
+    ]
+  },
+  {
+    "nome": "Furosemida",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Lasix",
+      "Furosemil"
+    ]
+  },
+  {
+    "nome": "Furosemida",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Lasix"
+    ]
+  },
+  {
+    "nome": "Furosemida",
+    "dosagemSugerida": "40mg injetável",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 12,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Lasix"
+    ]
+  },
+  {
+    "nome": "Hidroclorotiazida",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Clorana"
+    ]
+  },
+  {
+    "nome": "Hidroclorotiazida",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Clorana"
+    ]
+  },
+  {
+    "nome": "Manitol",
+    "dosagemSugerida": "100mg solução",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Diurético",
+    "comerciais": []
+  },
+  {
+    "nome": "Torsemida",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Demedex"
+    ]
+  },
+  {
+    "nome": "Torsemida",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Diurético",
+    "comerciais": [
+      "Demedex"
+    ]
+  },
+  {
+    "nome": "Carbamazepina",
+    "dosagemSugerida": "200mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Estabilizador de Humor",
+    "comerciais": [
+      "Tegretol"
+    ]
+  },
+  {
+    "nome": "Carbonato de Lítio",
+    "dosagemSugerida": "300mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Estabilizador de Humor",
+    "comerciais": [
+      "Carbolitium",
+      "Lithium"
+    ]
+  },
+  {
+    "nome": "Carbonato de Lítio",
+    "dosagemSugerida": "450mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Estabilizador de Humor",
+    "comerciais": [
+      "Carbolitium"
+    ]
+  },
+  {
+    "nome": "Lamotrigina",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Estabilizador de Humor",
+    "comerciais": [
+      "Lamictal"
+    ]
+  },
+  {
+    "nome": "Oxcarbazepina",
+    "dosagemSugerida": "600mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Estabilizador de Humor",
+    "comerciais": [
+      "Trileptal"
+    ]
+  },
+  {
+    "nome": "Atorvastatina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Lipitor",
+      "Atortil",
+      "Citalor"
+    ]
+  },
+  {
+    "nome": "Atorvastatina",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Lipitor",
+      "Atortil"
+    ]
+  },
+  {
+    "nome": "Atorvastatina",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Lipitor",
+      "Citalor"
+    ]
+  },
+  {
+    "nome": "Atorvastatina",
+    "dosagemSugerida": "80mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Lipitor"
+    ]
+  },
+  {
+    "nome": "Ezetimiba",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Ezetrol",
+      "Zetia"
+    ]
+  },
+  {
+    "nome": "Fenofibrato",
+    "dosagemSugerida": "200mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Lipanon",
+      "Fenofibrato"
+    ]
+  },
+  {
+    "nome": "Pravastatina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Pravacol",
+      "Mevalotin"
+    ]
+  },
+  {
+    "nome": "Pravastatina",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Pravacol"
+    ]
+  },
+  {
+    "nome": "Pravastatina",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Pravacol"
+    ]
+  },
+  {
+    "nome": "Rosuvastatina",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Crestor",
+      "Rosuvast"
+    ]
+  },
+  {
+    "nome": "Rosuvastatina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Crestor",
+      "Rosuvast"
+    ]
+  },
+  {
+    "nome": "Rosuvastatina",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Crestor",
+      "Rosuvast"
+    ]
+  },
+  {
+    "nome": "Sinvastatina",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Zocor",
+      "Sinvastacor",
+      "Cibadex"
+    ]
+  },
+  {
+    "nome": "Sinvastatina",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Zocor",
+      "Sinvastacor"
+    ]
+  },
+  {
+    "nome": "Sinvastatina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Zocor"
+    ]
+  },
+  {
+    "nome": "Ácido Nicotínico",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Estatina",
+    "comerciais": [
+      "Niaspan"
+    ]
+  },
+  {
+    "nome": "5-HTP (Grifonia)",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "5-HTP",
+      "Grifonia"
+    ]
+  },
+  {
+    "nome": "Alcachofra",
+    "dosagemSugerida": "300mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Alcachofra"
+    ]
+  },
+  {
+    "nome": "Aloe Vera (Babosa)",
+    "dosagemSugerida": "gel",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Fitoterápico",
+    "comerciais": []
+  },
+  {
+    "nome": "Arnica (Arnica montana)",
+    "dosagemSugerida": "gel",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Arnica Gel"
+    ]
+  },
+  {
+    "nome": "Ashwagandha (Withania)",
+    "dosagemSugerida": "300mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Ashwagandha",
+      "Withania"
+    ]
+  },
+  {
+    "nome": "Boldo (Fumária)",
+    "dosagemSugerida": "100mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Boldo"
+    ]
+  },
+  {
+    "nome": "Castanha da Índia",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Varicel"
+    ]
+  },
+  {
+    "nome": "Cavalinha (Equisetum)",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Cavalinha"
+    ]
+  },
+  {
+    "nome": "Centella Asiática",
+    "dosagemSugerida": "30mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Centella Asiatica"
+    ]
+  },
+  {
+    "nome": "Chapéu de Couro (Echinodorus)",
+    "dosagemSugerida": "300mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Chapéu de Couro"
+    ]
+  },
+  {
+    "nome": "Cogumelo Reishi (Ganoderma)",
+    "dosagemSugerida": "500mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Reishi",
+      "Ganoderma"
+    ]
+  },
+  {
+    "nome": "Cáscara Sagrada",
+    "dosagemSugerida": "400mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Cáscara Sagrada"
+    ]
+  },
+  {
+    "nome": "Cúrcuma + Piperina",
+    "dosagemSugerida": "500mg + 5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Cúrcuma com Piperina"
+    ]
+  },
+  {
+    "nome": "Equinácea",
+    "dosagemSugerida": "400mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Equinácea"
+    ]
+  },
+  {
+    "nome": "Espinheira Santa",
+    "dosagemSugerida": "250mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Espinheira Santa"
+    ]
+  },
+  {
+    "nome": "Garcinia Cambogia",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Garcinia"
+    ]
+  },
+  {
+    "nome": "Ginkgo Biloba",
+    "dosagemSugerida": "80mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Ginkgo Plus",
+      "Tebonin",
+      "Gingko"
+    ]
+  },
+  {
+    "nome": "Ginkgo Biloba",
+    "dosagemSugerida": "120mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Tebonin"
+    ]
+  },
+  {
+    "nome": "Ginseng (Panax)",
+    "dosagemSugerida": "200mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Ginseng",
+      "Panax"
+    ]
+  },
+  {
+    "nome": "Guaco (Mikania)",
+    "dosagemSugerida": "50mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Xarope de Guaco",
+      "Guaco"
+    ]
+  },
+  {
+    "nome": "Harpagofito (Garra do Diabo)",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Harpagofito"
+    ]
+  },
+  {
+    "nome": "Hortelã (óleo essencial)",
+    "dosagemSugerida": "10mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Hortelã"
+    ]
+  },
+  {
+    "nome": "Isoflavonas da Soja",
+    "dosagemSugerida": "120mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Isoflavina",
+      "Soja Caps"
+    ]
+  },
+  {
+    "nome": "L-Teanina",
+    "dosagemSugerida": "200mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "L-Teanina"
+    ]
+  },
+  {
+    "nome": "Maca Peruana",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Maca Peruana"
+    ]
+  },
+  {
+    "nome": "Passiflora (Maracujá)",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Maracujina",
+      "Sintocalmy"
+    ]
+  },
+  {
+    "nome": "Pilocarpina colírio",
+    "dosagemSugerida": "2%",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Pilocarpina",
+      "Isopto Carpina"
+    ]
+  },
+  {
+    "nome": "Pilocarpina colírio",
+    "dosagemSugerida": "4%",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Pilocarpina"
+    ]
+  },
+  {
+    "nome": "Quebra-Pedra (Phyllanthus)",
+    "dosagemSugerida": "500mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Quebra-Pedra"
+    ]
+  },
+  {
+    "nome": "Sene",
+    "dosagemSugerida": "250mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Sene"
+    ]
+  },
+  {
+    "nome": "Sucupira (Pterodon)",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Sucupira"
+    ]
+  },
+  {
+    "nome": "Tribulus Terrestris",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Tribulus"
+    ]
+  },
+  {
+    "nome": "Unha de Gato",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Unha de Gato"
+    ]
+  },
+  {
+    "nome": "Valeriana",
+    "dosagemSugerida": "250mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Valerimed",
+      "Calman"
+    ]
+  },
+  {
+    "nome": "Valeriana",
+    "dosagemSugerida": "500mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Fitoterápico",
+    "comerciais": [
+      "Valerimed"
+    ]
+  },
+  {
+    "nome": "Bimatoprosta colírio",
+    "dosagemSugerida": "0.3mg/ml",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Glaucoma",
+    "comerciais": [
+      "Lumigan"
+    ]
+  },
+  {
+    "nome": "Brimonidina colírio",
+    "dosagemSugerida": "0.2%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Glaucoma",
+    "comerciais": [
+      "Alphagan",
+      "Brimonidina"
+    ]
+  },
+  {
+    "nome": "Brinzolamida colírio",
+    "dosagemSugerida": "1%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Glaucoma",
+    "comerciais": [
+      "Azopt"
+    ]
+  },
+  {
+    "nome": "Dorzolamida colírio",
+    "dosagemSugerida": "2%",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Glaucoma",
+    "comerciais": [
+      "Trusopt",
+      "Dorzolamida"
+    ]
+  },
+  {
+    "nome": "Latanoprosta colírio",
+    "dosagemSugerida": "50mcg/ml",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Glaucoma",
+    "comerciais": [
+      "Xalatan",
+      "Latanoprost",
+      "Glauprost"
+    ]
+  },
+  {
+    "nome": "Pilocarpina colírio",
+    "dosagemSugerida": "2%",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Glaucoma",
+    "comerciais": [
+      "Pilocarpina"
+    ]
+  },
+  {
+    "nome": "Timolol + Latanoprosta colírio",
+    "dosagemSugerida": "0.5% + 50mcg/ml",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Glaucoma",
+    "comerciais": [
+      "Xalacom"
+    ]
+  },
+  {
+    "nome": "Timolol colírio",
+    "dosagemSugerida": "0.5%",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Glaucoma",
+    "comerciais": [
+      "Timoptol",
+      "Timolol"
+    ]
+  },
+  {
+    "nome": "Travoprosta colírio",
+    "dosagemSugerida": "40mcg/ml",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Glaucoma",
+    "comerciais": [
+      "Travatan"
+    ]
+  },
+  {
+    "nome": "Alfuzosina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hiperplasia Prostática",
+    "comerciais": [
+      "Alfuzosina",
+      "Xatral XL"
+    ]
+  },
+  {
+    "nome": "Doxazosina",
+    "dosagemSugerida": "2mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hiperplasia Prostática",
+    "comerciais": [
+      "Cardoxin",
+      "Doxazosina"
+    ]
+  },
+  {
+    "nome": "Doxazosina",
+    "dosagemSugerida": "4mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hiperplasia Prostática",
+    "comerciais": [
+      "Cardoxin"
+    ]
+  },
+  {
+    "nome": "Dutasterida",
+    "dosagemSugerida": "0.5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hiperplasia Prostática",
+    "comerciais": [
+      "Avodart",
+      "Dutasterida"
+    ]
+  },
+  {
+    "nome": "Finasterida",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hiperplasia Prostática",
+    "comerciais": [
+      "Proscar",
+      "Finasterida",
+      "Finastad"
+    ]
+  },
+  {
+    "nome": "Sinvastatina + Tansulosina",
+    "dosagemSugerida": "20mg + 0.4mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hiperplasia Prostática",
+    "comerciais": []
+  },
+  {
+    "nome": "Tansulosina",
+    "dosagemSugerida": "0.4mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hiperplasia Prostática",
+    "comerciais": [
+      "Uronid",
+      "Tansulosina",
+      "Tamsiloz"
+    ]
+  },
+  {
+    "nome": "Terazosina",
+    "dosagemSugerida": "2mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hiperplasia Prostática",
+    "comerciais": [
+      "Hytrin",
+      "Terazosina"
+    ]
+  },
+  {
+    "nome": "Terazosina",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hiperplasia Prostática",
+    "comerciais": [
+      "Hytrin"
+    ]
+  },
+  {
+    "nome": "Clonazepam",
+    "dosagemSugerida": "2mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hipnótico",
+    "comerciais": [
+      "Rivotril"
+    ]
+  },
+  {
+    "nome": "Diazepam",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hipnótico",
+    "comerciais": [
+      "Valium"
+    ]
+  },
+  {
+    "nome": "Doxepina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hipnótico",
+    "comerciais": [
+      "Sinequan"
+    ]
+  },
+  {
+    "nome": "Doxepina",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hipnótico",
+    "comerciais": [
+      "Sinequan"
+    ]
+  },
+  {
+    "nome": "Melatonina",
+    "dosagemSugerida": "0.21mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hipnótico",
+    "comerciais": [
+      "Melatonina",
+      "Melalive"
+    ]
+  },
+  {
+    "nome": "Melatonina",
+    "dosagemSugerida": "1mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hipnótico",
+    "comerciais": [
+      "Melatonina"
+    ]
+  },
+  {
+    "nome": "Melatonina",
+    "dosagemSugerida": "3mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hipnótico",
+    "comerciais": [
+      "Melatonina"
+    ]
+  },
+  {
+    "nome": "Melatonina",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hipnótico",
+    "comerciais": [
+      "Melatonina"
+    ]
+  },
+  {
+    "nome": "Zolpidem",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hipnótico",
+    "comerciais": [
+      "Stilnox",
+      "Zolpidem",
+      "Nocten"
+    ]
+  },
+  {
+    "nome": "Zopiclona",
+    "dosagemSugerida": "7.5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hipnótico",
+    "comerciais": [
+      "Imovane",
+      "Zopiclona"
+    ]
+  },
+  {
+    "nome": "Levotiroxina Sódica (T4)",
+    "dosagemSugerida": "25mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hormônio Tireoidiano",
+    "comerciais": [
+      "Puran T4",
+      "Synthroid",
+      "Levotiroxina"
+    ]
+  },
+  {
+    "nome": "Levotiroxina Sódica (T4)",
+    "dosagemSugerida": "50mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hormônio Tireoidiano",
+    "comerciais": [
+      "Puran T4",
+      "Synthroid"
+    ]
+  },
+  {
+    "nome": "Levotiroxina Sódica (T4)",
+    "dosagemSugerida": "75mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hormônio Tireoidiano",
+    "comerciais": [
+      "Puran T4",
+      "Synthroid"
+    ]
+  },
+  {
+    "nome": "Levotiroxina Sódica (T4)",
+    "dosagemSugerida": "100mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hormônio Tireoidiano",
+    "comerciais": [
+      "Puran T4",
+      "Synthroid"
+    ]
+  },
+  {
+    "nome": "Levotiroxina Sódica (T4)",
+    "dosagemSugerida": "125mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hormônio Tireoidiano",
+    "comerciais": [
+      "Puran T4",
+      "Synthroid"
+    ]
+  },
+  {
+    "nome": "Levotiroxina Sódica (T4)",
+    "dosagemSugerida": "150mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hormônio Tireoidiano",
+    "comerciais": [
+      "Puran T4",
+      "Synthroid"
+    ]
+  },
+  {
+    "nome": "Levotiroxina Sódica (T4)",
+    "dosagemSugerida": "200mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Hormônio Tireoidiano",
+    "comerciais": [
+      "Synthroid"
+    ]
+  },
+  {
+    "nome": "Metimazol",
+    "dosagemSugerida": "5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Hormônio Tireoidiano",
+    "comerciais": [
+      "Tapazol",
+      "Metimazol"
+    ]
+  },
+  {
+    "nome": "Metimazol",
+    "dosagemSugerida": "10mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Hormônio Tireoidiano",
+    "comerciais": [
+      "Tapazol"
+    ]
+  },
+  {
+    "nome": "Propiltiouracila (PTU)",
+    "dosagemSugerida": "100mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Hormônio Tireoidiano",
+    "comerciais": [
+      "Propiltiouracila"
+    ]
+  },
+  {
+    "nome": "Darifenacina",
+    "dosagemSugerida": "7.5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Incontinência Urinária",
+    "comerciais": [
+      "Enablex"
+    ]
+  },
+  {
+    "nome": "Desmopressina",
+    "dosagemSugerida": "0.1mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Incontinência Urinária",
+    "comerciais": [
+      "DDAVP",
+      "Desmopressina"
+    ]
+  },
+  {
+    "nome": "Desmopressina spray",
+    "dosagemSugerida": "10mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Incontinência Urinária",
+    "comerciais": [
+      "DDAVP spray"
+    ]
+  },
+  {
+    "nome": "Mirabegrona",
+    "dosagemSugerida": "50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Incontinência Urinária",
+    "comerciais": [
+      "Betmiga"
+    ]
+  },
+  {
+    "nome": "Oxibutinina",
+    "dosagemSugerida": "5mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Incontinência Urinária",
+    "comerciais": [
+      "Retemic",
+      "Oxibutinina"
+    ]
+  },
+  {
+    "nome": "Solifenacina",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Incontinência Urinária",
+    "comerciais": [
+      "Vesicare"
+    ]
+  },
+  {
+    "nome": "Solifenacina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Incontinência Urinária",
+    "comerciais": [
+      "Vesicare"
+    ]
+  },
+  {
+    "nome": "Tolterodina",
+    "dosagemSugerida": "2mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Incontinência Urinária",
+    "comerciais": [
+      "Detrusitol",
+      "Tolterodina"
+    ]
+  },
+  {
+    "nome": "Tolterodina",
+    "dosagemSugerida": "4mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Incontinência Urinária",
+    "comerciais": [
+      "Detrusitol"
+    ]
+  },
+  {
+    "nome": "Betaina-Histidina (Betaistina)",
+    "dosagemSugerida": "16mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Labirintopatia",
+    "comerciais": [
+      "Betaserc",
+      "Labirin",
+      "Betaistina"
+    ]
+  },
+  {
+    "nome": "Betaina-Histidina (Betaistina)",
+    "dosagemSugerida": "24mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Labirintopatia",
+    "comerciais": [
+      "Betaserc"
+    ]
+  },
+  {
+    "nome": "Betaina-Histidina (Betaistina)",
+    "dosagemSugerida": "8mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Labirintopatia",
+    "comerciais": [
+      "Betaistina"
+    ]
+  },
+  {
+    "nome": "Cinarizina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Labirintopatia",
+    "comerciais": [
+      "Stugeron"
+    ]
+  },
+  {
+    "nome": "Cinarizina",
+    "dosagemSugerida": "75mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Labirintopatia",
+    "comerciais": [
+      "Stugeron"
+    ]
+  },
+  {
+    "nome": "Dimenidrinato",
+    "dosagemSugerida": "50mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Labirintopatia",
+    "comerciais": [
+      "Dramin",
+      "Vonau"
+    ]
+  },
+  {
+    "nome": "Dimenidrinato + Piridoxina",
+    "dosagemSugerida": "50mg + 50mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Labirintopatia",
+    "comerciais": [
+      "Dramin B6"
+    ]
+  },
+  {
+    "nome": "Flunarizina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Labirintopatia",
+    "comerciais": [
+      "Vertix"
+    ]
+  },
+  {
+    "nome": "Meclizina",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Labirintopatia",
+    "comerciais": [
+      "Meclin"
+    ]
+  },
+  {
+    "nome": "Baclofeno",
+    "dosagemSugerida": "10mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Neuromuscular",
+    "comerciais": [
+      "Baclofeno",
+      "Lioresal"
+    ]
+  },
+  {
+    "nome": "Baclofeno",
+    "dosagemSugerida": "20mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Neuromuscular",
+    "comerciais": [
+      "Lioresal"
+    ]
+  },
+  {
+    "nome": "Carisoprodol",
+    "dosagemSugerida": "350mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Neuromuscular",
+    "comerciais": [
+      "Mionevrix",
+      "Tandrilax"
+    ]
+  },
+  {
+    "nome": "Ciclobenzaprina",
+    "dosagemSugerida": "5mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Neuromuscular",
+    "comerciais": [
+      "Miosan",
+      "Ciclobenzaprina"
+    ]
+  },
+  {
+    "nome": "Ciclobenzaprina",
+    "dosagemSugerida": "10mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Neuromuscular",
+    "comerciais": [
+      "Miosan"
+    ]
+  },
+  {
+    "nome": "Metocarbamol",
+    "dosagemSugerida": "500mg",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Neuromuscular",
+    "comerciais": [
+      "Robaxin",
+      "Metocarbamol"
+    ]
+  },
+  {
+    "nome": "Orfenadrina",
+    "dosagemSugerida": "60mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Neuromuscular",
+    "comerciais": [
+      "Orfenadrina"
+    ]
+  },
+  {
+    "nome": "Piridostigmina",
+    "dosagemSugerida": "60mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Neuromuscular",
+    "comerciais": [
+      "Mestinon"
+    ]
+  },
+  {
+    "nome": "Tizanidina",
+    "dosagemSugerida": "2mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Neuromuscular",
+    "comerciais": [
+      "Sirdalud",
+      "Tizanidina"
+    ]
+  },
+  {
+    "nome": "Tizanidina",
+    "dosagemSugerida": "4mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Neuromuscular",
+    "comerciais": [
+      "Sirdalud"
+    ]
+  },
+  {
+    "nome": "Alendronato de Sódio",
+    "dosagemSugerida": "70mg",
+    "frequencia": "1 vez por semana",
+    "intervaloHoras": 168,
+    "categoria": "Osteoporose",
+    "comerciais": [
+      "Fosamax",
+      "Alendronato",
+      "Endronax"
+    ]
+  },
+  {
+    "nome": "Calcitonina spray",
+    "dosagemSugerida": "200UI",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Osteoporose",
+    "comerciais": [
+      "Calcitonina"
+    ]
+  },
+  {
+    "nome": "Denosumabe",
+    "dosagemSugerida": "60mg injetável",
+    "frequencia": "1 vez a cada 6 meses",
+    "intervaloHoras": 4320,
+    "categoria": "Osteoporose",
+    "comerciais": [
+      "Prolia"
+    ]
+  },
+  {
+    "nome": "Raloxifeno",
+    "dosagemSugerida": "60mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Osteoporose",
+    "comerciais": [
+      "Evista"
+    ]
+  },
+  {
+    "nome": "Ranexato de Estrôncio",
+    "dosagemSugerida": "2g",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Osteoporose",
+    "comerciais": [
+      "Protos"
+    ]
+  },
+  {
+    "nome": "Risedronato de Sódio",
+    "dosagemSugerida": "35mg",
+    "frequencia": "1 vez por semana",
+    "intervaloHoras": 168,
+    "categoria": "Osteoporose",
+    "comerciais": [
+      "Actonel"
+    ]
+  },
+  {
+    "nome": "Teriparatida",
+    "dosagemSugerida": "20mcg injetável",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Osteoporose",
+    "comerciais": [
+      "Fortéo"
+    ]
+  },
+  {
+    "nome": "Ácido Zoledrônico",
+    "dosagemSugerida": "5mg injetável",
+    "frequencia": "1 vez ao ano",
+    "intervaloHoras": 8760,
+    "categoria": "Osteoporose",
+    "comerciais": [
+      "Aclasta",
+      "Zometa"
+    ]
+  },
+  {
+    "nome": "Bicarbonato de Sódio",
+    "dosagemSugerida": "500mg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Estomazil"
+    ]
+  },
+  {
+    "nome": "Bromoprida",
+    "dosagemSugerida": "10mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Digesan",
+      "Plasil"
+    ]
+  },
+  {
+    "nome": "Carbonato de Cálcio",
+    "dosagemSugerida": "500mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Calcitrat",
+      "Cálcio"
+    ]
+  },
+  {
+    "nome": "Dimenidrinato",
+    "dosagemSugerida": "50mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Dramin",
+      "Vonau"
+    ]
+  },
+  {
+    "nome": "Dimenidrinato + Piridoxina",
+    "dosagemSugerida": "50mg + 50mg",
+    "frequencia": "4 em 4 horas",
+    "intervaloHoras": 4,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Dramin B6"
+    ]
+  },
+  {
+    "nome": "Domperidona",
+    "dosagemSugerida": "10mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Peridal",
+      "Motilium"
+    ]
+  },
+  {
+    "nome": "Esomeprazol",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Nexium",
+      "Esomeprazol"
+    ]
+  },
+  {
+    "nome": "Esomeprazol",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Nexium"
+    ]
+  },
+  {
+    "nome": "Famotidina",
+    "dosagemSugerida": "20mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Ulcenax",
+      "Famox"
+    ]
+  },
+  {
+    "nome": "Famotidina",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Ulcenax"
+    ]
+  },
+  {
+    "nome": "Hidróxido de Alumínio",
+    "dosagemSugerida": "60mg/ml",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Pepsamar"
+    ]
+  },
+  {
+    "nome": "Lansoprazol",
+    "dosagemSugerida": "30mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Lanzol",
+      "Lansoprazol"
+    ]
+  },
+  {
+    "nome": "Metoclopramida",
+    "dosagemSugerida": "10mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Plasil",
+      "Digesan"
+    ]
+  },
+  {
+    "nome": "Omeprazol",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Losec",
+      "Omeprazol",
+      "Gastrium"
+    ]
+  },
+  {
+    "nome": "Omeprazol",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Losec"
+    ]
+  },
+  {
+    "nome": "Pantoprazol",
+    "dosagemSugerida": "20mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Pantoc",
+      "Tecta",
+      "Pantoprazol"
+    ]
+  },
+  {
+    "nome": "Pantoprazol",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Pantoc",
+      "Tecta"
+    ]
+  },
+  {
+    "nome": "Ranitidina",
+    "dosagemSugerida": "150mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Label",
+      "Ranitidina"
+    ]
+  },
+  {
+    "nome": "Ranitidina",
+    "dosagemSugerida": "300mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Label"
+    ]
+  },
+  {
+    "nome": "Sucralfato",
+    "dosagemSugerida": "1g",
+    "frequencia": "4 vezes ao dia",
+    "intervaloHoras": 6,
+    "categoria": "Protetor Gástrico",
+    "comerciais": [
+      "Sucrafil",
+      "Sucralfato"
+    ]
+  },
+  {
+    "nome": "Biotina",
+    "dosagemSugerida": "5000mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Biotina"
+    ]
+  },
+  {
+    "nome": "Carbonato de Cálcio",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Calcitrat",
+      "Caltrate"
+    ]
+  },
+  {
+    "nome": "Carbonato de Cálcio + Vitamina D",
+    "dosagemSugerida": "500mg + 400UI",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Caltrate D",
+      "Osteocálcio D"
+    ]
+  },
+  {
+    "nome": "Carnosina",
+    "dosagemSugerida": "500mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Carnosina"
+    ]
+  },
+  {
+    "nome": "Coenzima Q10",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "CQ10",
+      "Ubiquinol"
+    ]
+  },
+  {
+    "nome": "Colágeno + Vitamina C",
+    "dosagemSugerida": "7.5g + 60mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Colágeno com Vitamina C"
+    ]
+  },
+  {
+    "nome": "Colágeno Tipo II",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Colágeno",
+      "Articol"
+    ]
+  },
+  {
+    "nome": "Complexo B",
+    "dosagemSugerida": "1 comprimido",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Complexo B",
+      "Geriaton"
+    ]
+  },
+  {
+    "nome": "Cromo (Picolinato)",
+    "dosagemSugerida": "200mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Cromo"
+    ]
+  },
+  {
+    "nome": "Cromo (Picolinato)",
+    "dosagemSugerida": "500mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Cromo"
+    ]
+  },
+  {
+    "nome": "Curcumina (Cúrcuma)",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Curcumina",
+      "Cúrcuma"
+    ]
+  },
+  {
+    "nome": "Cálcio + Vitamina D + Vitamina K2",
+    "dosagemSugerida": "500mg + 1000UI + 45mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Osteocálcio K2"
+    ]
+  },
+  {
+    "nome": "Ferripolimaltose (Ferro)",
+    "dosagemSugerida": "100mg/ml solução",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Noripurum"
+    ]
+  },
+  {
+    "nome": "Ferripolimaltose + Ácido Fólico",
+    "dosagemSugerida": "100mg + 0.35mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Noripurum Fólico"
+    ]
+  },
+  {
+    "nome": "Glucosamina + Condroitina",
+    "dosagemSugerida": "500mg + 400mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Artrin",
+      "Articol",
+      "Glucosamina"
+    ]
+  },
+  {
+    "nome": "Glucosamina + Condroitina",
+    "dosagemSugerida": "1500mg + 1200mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Artrin"
+    ]
+  },
+  {
+    "nome": "L-Carnitina",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "L-Carnitina"
+    ]
+  },
+  {
+    "nome": "MSM (Metilsulfonilmetano)",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "MSM"
+    ]
+  },
+  {
+    "nome": "Magnésio (Bisglicinato)",
+    "dosagemSugerida": "300mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Magnésio"
+    ]
+  },
+  {
+    "nome": "Magnésio (Quelato)",
+    "dosagemSugerida": "400mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Magnésio Quelato"
+    ]
+  },
+  {
+    "nome": "Piridoxina (Vitamina B6)",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Vitamina B6"
+    ]
+  },
+  {
+    "nome": "Potássio (Cloreto de Potássio)",
+    "dosagemSugerida": "600mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Slow-K",
+      "KCl"
+    ]
+  },
+  {
+    "nome": "Potássio (Cloreto de Potássio)",
+    "dosagemSugerida": "1200mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Slow-K"
+    ]
+  },
+  {
+    "nome": "Probiótico (Lactobacillus)",
+    "dosagemSugerida": "1 capsula",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Probiótico",
+      "Floratil",
+      "Simfort"
+    ]
+  },
+  {
+    "nome": "Probiótico (Saccharomyces boulardii)",
+    "dosagemSugerida": "1 capsula",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Floratil",
+      "Repoflor"
+    ]
+  },
+  {
+    "nome": "Resveratrol",
+    "dosagemSugerida": "100mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Resveratrol",
+      "Trans-Resveratrol"
+    ]
+  },
+  {
+    "nome": "Selênio",
+    "dosagemSugerida": "200mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Selênio Quelato"
+    ]
+  },
+  {
+    "nome": "Sulfato Ferroso",
+    "dosagemSugerida": "40mg Fe",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Fer-in-Sol",
+      "Neo-Ferro"
+    ]
+  },
+  {
+    "nome": "Sulfato Ferroso",
+    "dosagemSugerida": "100mg Fe",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Fer-in-Sol"
+    ]
+  },
+  {
+    "nome": "Tiamina (Vitamina B1)",
+    "dosagemSugerida": "300mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Vitamina B1"
+    ]
+  },
+  {
+    "nome": "Vitamina A (Retinol)",
+    "dosagemSugerida": "10000UI",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Vitamina A"
+    ]
+  },
+  {
+    "nome": "Vitamina B12 (Cianocobalamina)",
+    "dosagemSugerida": "5000mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Metilcobalamina",
+      "Vitamina B12"
+    ]
+  },
+  {
+    "nome": "Vitamina B12 injetável",
+    "dosagemSugerida": "5000mcg/ml",
+    "frequencia": "conforme prescrição",
+    "intervaloHoras": 0,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Cianocobalamina injetável"
+    ]
+  },
+  {
+    "nome": "Vitamina C (Ácido Ascórbico)",
+    "dosagemSugerida": "500mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Vitamina C",
+      "Redoxon"
+    ]
+  },
+  {
+    "nome": "Vitamina C (Ácido Ascórbico)",
+    "dosagemSugerida": "1g",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Redoxon",
+      "Vitamina C efervescente"
+    ]
+  },
+  {
+    "nome": "Vitamina D (Colecalciferol)",
+    "dosagemSugerida": "1000UI",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Vitamina D",
+      "Deltavit"
+    ]
+  },
+  {
+    "nome": "Vitamina D (Colecalciferol)",
+    "dosagemSugerida": "2000UI",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Vitamina D"
+    ]
+  },
+  {
+    "nome": "Vitamina D (Colecalciferol)",
+    "dosagemSugerida": "7000UI",
+    "frequencia": "1 vez por semana",
+    "intervaloHoras": 168,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Vitamina D semanal"
+    ]
+  },
+  {
+    "nome": "Vitamina D (Colecalciferol)",
+    "dosagemSugerida": "50000UI",
+    "frequencia": "1 vez por mes",
+    "intervaloHoras": 720,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Vitamina D mensal"
+    ]
+  },
+  {
+    "nome": "Vitamina E (Tocoferol)",
+    "dosagemSugerida": "400UI",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Vitamina E"
+    ]
+  },
+  {
+    "nome": "Vitamina K2 (Menaquinona)",
+    "dosagemSugerida": "45mcg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Vitamina K2",
+      "MK-7"
+    ]
+  },
+  {
+    "nome": "Zinco (Sulfato de Zinco)",
+    "dosagemSugerida": "25mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Zinco"
+    ]
+  },
+  {
+    "nome": "Ácido Fólico",
+    "dosagemSugerida": "5mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Ácido Fólico",
+      "Folidil"
+    ]
+  },
+  {
+    "nome": "Ômega 3",
+    "dosagemSugerida": "1000mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Ômega 3",
+      "Vitalpérola"
+    ]
+  },
+  {
+    "nome": "Ômega 3",
+    "dosagemSugerida": "2000mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Suplemento",
+    "comerciais": [
+      "Ômega 3"
+    ]
+  },
+  {
+    "nome": "Isossorbida",
+    "dosagemSugerida": "5mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Vasodilatador",
+    "comerciais": [
+      "Monocordil",
+      "Isordil"
+    ]
+  },
+  {
+    "nome": "Isossorbida",
+    "dosagemSugerida": "20mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Vasodilatador",
+    "comerciais": [
+      "Monocordil"
+    ]
+  },
+  {
+    "nome": "Mononitrato de Isossorbida",
+    "dosagemSugerida": "40mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Vasodilatador",
+    "comerciais": [
+      "Monocordil"
+    ]
+  },
+  {
+    "nome": "Nitroglicerina adesivo",
+    "dosagemSugerida": "5mg/24h",
+    "frequencia": "1 adesivo ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Vasodilatador",
+    "comerciais": [
+      "Nitradisc"
+    ]
+  },
+  {
+    "nome": "Nitroglicerina sublingual",
+    "dosagemSugerida": "0.25mg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Vasodilatador",
+    "comerciais": [
+      "Nitradisc",
+      "Tinitrina"
+    ]
+  },
+  {
+    "nome": "Nitroglicerina sublingual",
+    "dosagemSugerida": "0.5mg",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Vasodilatador",
+    "comerciais": [
+      "Tinitrina"
+    ]
+  },
+  {
+    "nome": "Propatilnitrato",
+    "dosagemSugerida": "10mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Vasodilatador",
+    "comerciais": [
+      "Sustrate"
+    ]
+  },
+  {
+    "nome": "Benzocaína pomada",
+    "dosagemSugerida": "5%",
+    "frequencia": "conforme necessidade",
+    "intervaloHoras": 0,
+    "categoria": "Venoso",
+    "comerciais": [
+      "Xylocaína gel"
+    ]
+  },
+  {
+    "nome": "Diosmina + Hesperidina",
+    "dosagemSugerida": "500mg + 50mg",
+    "frequencia": "1 vez ao dia",
+    "intervaloHoras": 24,
+    "categoria": "Venoso",
+    "comerciais": [
+      "Daflon",
+      "Flavonid",
+      "Venaflon"
+    ]
+  },
+  {
+    "nome": "Diosmina + Hesperidina",
+    "dosagemSugerida": "450mg + 50mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Venoso",
+    "comerciais": [
+      "Daflon"
+    ]
+  },
+  {
+    "nome": "Heparina + Corticóide pomada",
+    "dosagemSugerida": "50mg + 5mg",
+    "frequencia": "3 vezes ao dia",
+    "intervaloHoras": 8,
+    "categoria": "Venoso",
+    "comerciais": [
+      "Ultraproct",
+      "Proctoglyvenol"
+    ]
+  },
+  {
+    "nome": "Heparina + Escina gel",
+    "dosagemSugerida": "50mg + 10mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Venoso",
+    "comerciais": [
+      "Reparil gel"
+    ]
+  },
+  {
+    "nome": "Heparina tópica (gel)",
+    "dosagemSugerida": "15g",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Venoso",
+    "comerciais": [
+      "Trombofób",
+      "Hirudoid"
+    ]
+  },
+  {
+    "nome": "Troxerrutina",
+    "dosagemSugerida": "500mg",
+    "frequencia": "2 vezes ao dia",
+    "intervaloHoras": 12,
+    "categoria": "Venoso",
+    "comerciais": [
+      "Venoruton",
+      "Rutina"
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+name: tomeremedio
+description: Aplicativo de segurança na administração de medicamentos para idosos
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Persistência local
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  path_provider: ^2.1.1
+
+  # Alarmes mesmo com app fechado
+  android_alarm_manager_plus: ^3.0.4
+
+  # Text-to-Speech
+  flutter_tts: ^3.8.5
+
+  # Chamada telefônica
+  url_launcher: ^6.2.2
+
+  # Entrada por voz (fala → texto)
+  speech_to_text: ^6.5.0
+
+  # Câmera e galeria para anexar foto
+  image_picker: ^1.0.7
+
+  # Permissões
+  permission_handler: ^11.3.0
+
+  # Notificações locais
+  flutter_local_notifications: ^17.0.0
+
+  # Provider para gerenciamento de estado
+  provider: ^6.1.1
+
+  # Intl para formatação de datas
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/medicamentos/medicamentos_brasil.json
