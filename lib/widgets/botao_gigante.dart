@@ -26,9 +26,11 @@ class BotaoGigante extends StatelessWidget {
   Widget build(BuildContext context) {
     final corFinal = cor ?? Theme.of(context).primaryColor;
 
-    return SizedBox(
-      width: largura,
-      height: altura,
+    return ConstrainedBox(
+      constraints: BoxConstraints(
+        minHeight: altura,
+        maxWidth: largura,
+      ),
       child: ElevatedButton(
         onPressed: carregando ? null : onPressed,
         style: ElevatedButton.styleFrom(
@@ -39,7 +41,7 @@ class BotaoGigante extends StatelessWidget {
             borderRadius: BorderRadius.circular(16),
           ),
           elevation: 4,
-          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
+          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
         ),
         child: carregando
             ? const SizedBox(
@@ -52,6 +54,7 @@ class BotaoGigante extends StatelessWidget {
               )
             : Row(
                 mainAxisAlignment: MainAxisAlignment.center,
+                mainAxisSize: MainAxisSize.min,
                 children: [
                   if (icone != null) ...[
                     Icon(icone, size: 36),
@@ -66,7 +69,7 @@ class BotaoGigante extends StatelessWidget {
                         letterSpacing: 1.2,
                       ),
                       textAlign: TextAlign.center,
-                      overflow: TextOverflow.ellipsis,
+                      maxLines: 2,
                     ),
                   ),
                 ],

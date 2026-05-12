@@ -621,11 +621,11 @@ class _CadastroMedicamentoScreenState extends State<CadastroMedicamentoScreen> {
                 ),
               const SizedBox(height: 24),
 
-              // Foto (opcional — apenas anexo visual)
-              const Text('Foto da Receita (opcional)', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+              // Foto do medicamento (opcional — apenas anexo visual)
+              const Text('Foto do Medicamento (opcional)', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
               const SizedBox(height: 8),
               const Text(
-                'Anexe uma foto para o cuidador visualizar — o app não processa a imagem.',
+                'Tire uma foto da caixa do remedio para reconhecer visualmente.',
                 style: TextStyle(fontSize: 16, color: Colors.grey),
               ),
               const SizedBox(height: 12),
@@ -649,7 +649,7 @@ class _CadastroMedicamentoScreenState extends State<CadastroMedicamentoScreen> {
                 ),
               ] else ...[
                 BotaoGigante(
-                  texto: 'Anexar Foto da Receita',
+                  texto: 'Tirar Foto do Medicamento',
                   icone: Icons.camera_alt,
                   onPressed: _anexarFoto,
                   cor: Colors.grey.shade600,
