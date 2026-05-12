@@ -23,13 +23,13 @@ O Tome Remédio nasceu de uma necessidade real: evitar que idosos esqueçam de t
 ```
                     ┌─────────────────────┐
                     │   Cadastro por Voz   │
-                    │  (speech_to_text)    │
+                    │  (speech_to_text)    │  ← funciona em Samsung, Motorola, Xiaomi etc.
                     └──────────┬──────────┘
                                │ fala → texto
                                ▼
                     ┌─────────────────────┐
                     │  Banco Local de      │
-                    │  Medicamentos (JSON) │ ← 93 medicamentos brasileiros
+                    │  Medicamentos (JSON) │ ← 684 medicamentos, 47 cat., 1037 marcas
                     │  + Autocomplete      │
                     └──────────┬──────────┘
                                │ seleção → preenche nome/dosagem/frequência
@@ -53,7 +53,7 @@ O Tome Remédio nasceu de uma necessidade real: evitar que idosos esqueçam de t
 ```
 /nc/projetos/tomeremedio/
 ├── assets/medicamentos/
-│   └── medicamentos_brasil.json       # 93 medicamentos brasileiros
+│   └── medicamentos_brasil.json       # 684 medicamentos brasileiros
 ├── lib/
 │   ├── main.dart                      # Entry point, injeção de dependências
 │   ├── app.dart                       # Configuração do MaterialApp e tema
@@ -83,7 +83,9 @@ O Tome Remédio nasceu de uma necessidade real: evitar que idosos esqueçam de t
 │   ├── AndroidManifest.xml            # Permissões essenciais
 │   └── kotlin/.../MainActivity.kt     # Platform channel do volume
 ├── test/
-│   └── escalonamento_test.dart        # 11 testes unitários
+│   ├── escalonamento_test.dart        # 11 testes unitários
+│   └── widget_test.dart               # Smoke test
+├── gerar_medicamentos.py              # Script para gerar o JSON de medicamentos
 ├── pubspec.yaml
 ├── LICENSE (GPLv3)
 ├── CONTEXTO.md
@@ -95,9 +97,10 @@ O Tome Remédio nasceu de uma necessidade real: evitar que idosos esqueçam de t
 ## Funcionalidades Implementadas
 
 ### 1. Cadastro de Medicamentos (V1 Offline)
-- **Banco local** com 93 medicamentos brasileiros comuns, organizados por categoria
+- **Banco local** com **684 medicamentos brasileiros** em 47 categorias, incluindo mais de 1000 marcas comerciais
 - **Autocomplete** enquanto digita — mostra nome, dosagem sugerida, frequência e categoria
-- **Entrada por voz** (`speech_to_text`) — o idoso fala o nome do remédio e o app preenche automaticamente
+- **Entrada por voz** (`speech_to_text`) — funciona em aparelhos com Google Play Services
+- Em aparelhos sem suporte de voz (Honor, Huawei), a seção de voz aparece com aviso, e o autocomplete funciona como entrada principal
 - Ao selecionar um medicamento do banco, preenche: nome, dosagem, frequência e intervalo de segurança
 - Câmera opcional apenas como anexo visual (sem processamento)
 - Dropdown de frequência com geração automática de horários
@@ -151,29 +154,39 @@ Alarme dispara → TTS + Notificação
 
 ## Banco Local de Medicamentos
 
-O arquivo `assets/medicamentos/medicamentos_brasil.json` contém 93 entradas cobrindo:
+O arquivo `assets/medicamentos/medicamentos_brasil.json` contém **684 entradas** em **47 categorias**, gerado pelo script `gerar_medicamentos.py`. Peso total ~151KB.
 
-| Categoria | Exemplos |
-|-----------|----------|
-| Anti-hipertensivo | Losartana, Enalapril, Captopril, Anlodipino |
-| Diurético | Hidroclorotiazida, Furosemida, Espironolactona |
-| Antidiabético | Metformina, Glibenclamida, Insulina, Dapagliflozina |
-| Antiplaquetário | AAS, Clopidogrel |
-| Estatina | Sinvastatina, Atorvastatina, Ezetimiba |
-| Protetor Gástrico | Omeprazol, Pantoprazol |
-| Betabloqueador | Carvedilol, Propranolol, Atenolol |
-| Antidepressivo | Escitalopram, Sertralina, Amitriptilina, Mirtazapina |
-| Ansiolítico | Clonazepam, Diazepam, Bromazepam |
-| Anticonvulsivante | Carbamazepina, Fenitoína, Levetiracetam |
-| Antipsicótico | Haloperidol, Risperidona, Quetiapina |
-| Antiparkinsoniano | Levodopa, Pramipexol, Biperideno |
-| Antidemencial | Donezepila, Rivastigmina |
-| Suplemento | Sulfato Ferroso, Vitamina D, Cálcio, Potássio |
-| Analgésico | Dipirona, Paracetamol, Tramadol |
-| Hormônio Tireoidiano | Levotiroxina Sódica |
-| E mais... | |
+### Categorias e quantidade de entradas
 
-O peso total do JSON é ~7KB. Zero dependência externa.
+| Categoria | Entradas | Categoria | Entradas |
+|-----------|----------|-----------|----------|
+| Anti-hipertensivo | 35 | Diurético | 14 |
+| Antidiabético | 25 | Estatina | 16 |
+| Betabloqueador | 17 | Antiplaquetário | 6 |
+| Protetor Gástrico | 20 | Antidepressivo | 31 |
+| Ansiolítico | 15 | Anticonvulsivante | 29 |
+| Antipsicótico | 22 | Antiparkinsoniano | 16 |
+| Antidemencial | 12 | Suplemento | 45 |
+| Analgésico | 22 | Analgésico Opioide | 15 |
+| Corticosteroide | 15 | Anticoagulante | 13 |
+| Cardiotônico | 12 | Vasodilatador | 7 |
+| Hormônio Tireoidiano | 10 | Fitoterápico | 35 |
+| Antibiótico | 24 | Antiviral | 12 |
+| Antifúngico | 10 | Antialérgico | 10 |
+| Broncodilatador | 14 | Antigotoso | 6 |
+| Hipnótico | 10 | Labirintopatia | 9 |
+| Antiemético | 8 | Antiespasmódico | 6 |
+| Anti-inflamatório | 16 | Anticoncepcional | 9 |
+| Estabilizador de Humor | 5 | Antiparasitário | 10 |
+| Colírio/Otológico | 9 | Dermatológico | 20 |
+| Glaucoma | 9 | Hiperplasia Prostática | 9 |
+| Incontinência Urinária | 9 | Osteoporose | 8 |
+| Disfunção Erétil | 7 | Neuromuscular | 10 |
+| Venoso | 7 | Dependência Química | 6 |
+| Cuidados Paliativos | 9 | | |
+
+O script `gerar_medicamentos.py` pode ser expandido para adicionar mais entradas facilmente.
+Baseado em RENAME, ANVISA e Bulário Eletrônico.
 
 ---
 
@@ -189,8 +202,26 @@ O peso total do JSON é ~7KB. Zero dependência externa.
 - OCR (ML Kit) adiciona ~5MB ao APK — pesado para hardware modesto
 - Tesseract é ainda mais pesado e impreciso em receitas manuscritas
 - Idosos com AVC e problemas de visão têm mais facilidade para **falar** do que para digitar
-- O speech-to-text do Android é nativo, offline e não adiciona peso ao APK
-- O banco local de 93 medicamentos cobre a grande maioria dos casos de uso
+- O speech-to-text do Android é nativo, não adiciona peso ao APK
+- O banco local de 684 medicamentos cobre a grande maioria dos casos de uso
+
+---
+
+## Problemas Conhecidos e Soluções
+
+### Tela branca no primeiro build
+- **Causa**: `AlarmeService extends ChangeNotifier` mas estava registrado como `Provider` genérico. O Provider bloqueia porque não consegue notificar mudanças.
+- **Solução**: Trocar `Provider<AlarmeService>` para `ChangeNotifierProvider<AlarmeService>` em `main.dart`.
+- **Fixa estrutural**: Adicionado `_initSafe<T>()` que isola falhas de inicialização por serviço.
+
+### Reconhecimento de voz em aparelhos Honor/Huawei
+- **Causa**: Aparelhos sem Google Play Services não têm o motor de reconhecimento de voz.
+- **Comportamento**: App detecta automaticamente e oculta o microfone. Mensagem "Voz indisponível neste aparelho. Use a digitação." é exibida.
+- **Autocomplete**: Funciona em 100% dos aparelhos como alternativa.
+
+### Permissão USB/adb para desenvolvimento
+- **Necessário**: `udev` rule para o dispositivo + usuário no grupo `plugdev`.
+- No Debian, `sudo` não está disponível por padrão.
 
 ---
 
@@ -211,15 +242,55 @@ flutter_lints: ^3.0.1              # Análise estática
 
 ---
 
+## Build e Testes
+
+```bash
+# Build APK debug
+flutter build apk --debug
+# Saída: build/app/outputs/flutter-apk/app-debug.apk
+
+# Build APK release (exige assinatura configurada)
+flutter build apk --release
+
+# Instalar direto no dispositivo conectado
+flutter install --debug
+
+# Testes
+flutter test                          # 12 testes (11 escalonamento + 1 smoke)
+flutter analyze                       # 0 issues
+
+# Logs do dispositivo
+flutter run --debug
+# Alternativa via adb:
+adb logcat | grep flutter
+```
+
+---
+
+## Repositório
+
+```bash
+git clone https://github.com/cmartinelli-hub/tomeremedio.git
+cd tomeremedio
+flutter pub get
+flutter build apk --debug
+```
+
+---
+
 ## Melhorias Futuras (V2 em diante)
 
-- [ ] OCR local (ML Kit ou Tesseract) para leitura de receitas escaneadas
-- [ ] Código de barras da caixa do remédio (barcode_scan2)
-- [ ] Histórico de administração com gráficos
-- [ ] Suporte a múltiplos contatos de emergência
-- [ ] Opção de mensagem SMS antes da ligação
-- [ ] Tema de alto contraste preto-e-branco
-- [ ] Testes em dispositivo físico Android 5+
+- [ ] **OCR local** — ML Kit para ler receitas escaneadas (peso no APK)
+- [ ] **Código de barras** — Leitor de código de barras da caixa do remédio
+- [ ] **Histórico visual** — Gráficos de administração, adesão por período
+- [ ] **Múltiplos contatos** — Vários contatos de emergência com prioridade
+- [ ] **SMS automático** — Mensagem de texto antes da ligação no escalonamento
+- [ ] **Tema preto-e-branco** — Alto contraste máximo para baixa visão
+- [ ] **Exportar dados** — CSV dos logs de administração
+- [ ] **Widget de alarme** — Atalho na tela inicial do Android
+- [ ] **Perfil de cuidador** — Modo cuidador com visão geral de múltiplos idosos
+- [ ] **Integração SUS** — Lista de postos, UBS próximas (opcional, requer GPS)
+- [ ] **TTS offline puro** — Alternativa para aparelhos sem Google Services
 
 ---
 
